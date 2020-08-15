@@ -1,0 +1,14 @@
+Find ip among files
+grep -rn '[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}'
+
+Find users
+cat /etc/passwd | grep /bin/bash
+
+Check sha1 hash
+sha1sum file
+
+Find users hash
+/etc/shadow
+find / -name '*shadow*' -exec ls -lt {} \; 2>/dev/null
+/var/shadow.bak
+
