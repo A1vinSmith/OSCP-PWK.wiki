@@ -16,3 +16,4 @@ https://hashcat.net/wiki/doku.php?id=example_hashes
 
 ### base64
 `echo hash | base64 -d`
+``cat hash.txt | base64 -d`
