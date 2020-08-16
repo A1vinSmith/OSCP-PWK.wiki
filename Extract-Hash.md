@@ -1,6 +1,14 @@
-### Websites
+## Websites
+### Crack
 * https://simplycalc.com/index.php
 * https://crackstation.net
+### Hash Examplse
+https://hashcat.net/wiki/doku.php?id=example_hashes
+
+## Hashcat
+`hashcat -a 0 -m 1800 hash /usr/share/wordlists/rockyou.txt`
+
+## Pipe
 
 ### base16 / hex
 `echo hash | xxd -r -p`
