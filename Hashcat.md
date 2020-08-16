@@ -1,1 +1,0 @@
-`zip2john christmaslists.zip > hash` `john hash`
