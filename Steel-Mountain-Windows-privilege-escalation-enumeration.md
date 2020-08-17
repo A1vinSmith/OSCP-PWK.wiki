@@ -1,7 +1,7 @@
 # With Metasploit
 
-https://blog.razrsec.uk/steel-mountain-walkthrough/
-https://medium.com/@ratiros01/tryhackme-steel-mountain-2ab2353cb302
+* https://blog.razrsec.uk/steel-mountain-walkthrough/
+* https://medium.com/@ratiros01/tryhackme-steel-mountain-2ab2353cb302
 
 ```
 upload shell_path/shell_name
