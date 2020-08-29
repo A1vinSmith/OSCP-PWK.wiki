@@ -7,6 +7,12 @@ cat /proc/version
 dmesg | grep Linux
 ```
 
+```
+/etc/lsb-release
+/etc/update-manager/meta-release
+/etc/os-release
+```
+
 Check sha1 hash
 `sha1sum file`
 
