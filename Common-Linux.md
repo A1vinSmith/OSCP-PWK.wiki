@@ -36,6 +36,8 @@ Find users hash
 List all progress
 `ps -aux`
 
+### Sed
+https://www.howtogeek.com/666395/how-to-use-the-sed-command-on-linux/
 
 
 
