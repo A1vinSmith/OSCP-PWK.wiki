@@ -4,6 +4,12 @@ Check sha1 hash
 Find ip among files
 `grep -rn '[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}'`
 
+Find flag in MOTD
+```
+cd /etc/update-motd.d
+grep -irn 'flag'
+```
+
 Find users
 `cat /etc/passwd | grep /bin/bash`
 
