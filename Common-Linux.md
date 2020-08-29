@@ -1,3 +1,12 @@
+Check Kernel Version
+https://phoenixnap.com/kb/check-linux-kernel-version
+```
+uname -a
+hostnamectl
+cat /proc/version
+dmesg | grep Linux
+```
+
 Check sha1 hash
 `sha1sum file`
 
