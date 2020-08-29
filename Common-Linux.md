@@ -12,6 +12,9 @@ Find users hash
 `find / -name '*shadow*' -exec ls -lt {} \; 2>/dev/null`
 `/var/shadow.bak`
 
+List all progress
+`ps -aux`
+
 
 
 
