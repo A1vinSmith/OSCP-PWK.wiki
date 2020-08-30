@@ -13,7 +13,9 @@ https://hashcat.net/wiki/doku.php?id=example_hashes
 # Pipe
 ### base16 / hex
 `echo hash | xxd -r -p`
+`xxd -r -p hash`
 
 ### base64
 `echo hash | base64 -d`
-``cat hash.txt | base64 -d`
+`cat hash.txt | base64 -d`
+`base64 -d hash`
