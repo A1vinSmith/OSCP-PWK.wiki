@@ -37,7 +37,7 @@ List all progress
 `ps -aux`
 
 Switch to another user
-`su -l user'
+`su -l user`
 
 ### Sed
 https://www.howtogeek.com/666395/how-to-use-the-sed-command-on-linux/
