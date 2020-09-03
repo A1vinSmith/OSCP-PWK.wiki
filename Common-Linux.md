@@ -42,5 +42,16 @@ Switch to another user
 ### Sed
 https://www.howtogeek.com/666395/how-to-use-the-sed-command-on-linux/
 
+### Find
+`find / -xdev -type f -print0 2>/dev/null | xargs -0 grep -E '^[a-z0-9]{32}$' 2>/dev/null`
+`-type f` only looking for regular files
+`-print0` prints the full file name
+`2>/dev/null` discards the output instead of printing it to a file
+
+
+`xargs -0` discards spaces, quotes and backslashes
+regex here matching 32 characters containing the characters a-z and 0-9
+
+
 
 
