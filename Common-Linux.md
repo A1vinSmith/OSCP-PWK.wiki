@@ -54,6 +54,7 @@ https://www.howtogeek.com/666395/how-to-use-the-sed-command-on-linux/
 
 ### Tr
 https://www.computerhope.com/unix/utr.htm
+`cat file | tr -d ' '` remove all the spaces within the file
 
 
 
