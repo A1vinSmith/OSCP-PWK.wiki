@@ -1,1 +1,1 @@
-Welcome to the oscp-sheet wiki!
+Welcome to the OSCP-PWK wiki!
