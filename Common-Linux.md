@@ -1,4 +1,4 @@
-Check Kernel Version
+### Check Kernel Version
 https://phoenixnap.com/kb/check-linux-kernel-version
 ```
 uname -a
@@ -7,36 +7,37 @@ cat /proc/version
 dmesg | grep Linux
 ```
 
+### Check Release
 ```
 /etc/lsb-release
 /etc/update-manager/meta-release
 /etc/os-release
 ```
 
-Check sha1 hash
+### Check sha1 hash
 `sha1sum file`
 
-Find ip among files
+### Find ip among files
 `grep -rn '[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}'`
 
-Find flag in MOTD
+### Find flag in MOTD
 ```
 cd /etc/update-motd.d
 grep -irn 'flag'
 ```
 
-Find users
+### Find users
 `cat /etc/passwd | grep /bin/bash`
 
-Find users hash
+### Find users hash
 `/etc/shadow`
 `find / -name '*shadow*' -exec ls -lt {} \; 2>/dev/null`
 `/var/shadow.bak`
 
-List all progress
+### List all progress
 `ps -aux`
 
-Switch to another user
+### Switch to another user
 `su -l user`
 
 ### Sed
