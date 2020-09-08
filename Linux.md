@@ -53,6 +53,9 @@ https://www.howtogeek.com/666395/how-to-use-the-sed-command-on-linux/
 * `xargs -0` discards spaces, quotes and backslashes
 * regex here matching 32 characters containing the characters a-z and 0-9
 
+### Make a reverse shell
+https://metahackers.pro/reverse-shells-101/
+
 ### Tr
 https://www.computerhope.com/unix/utr.htm
 
