@@ -55,6 +55,7 @@ https://www.howtogeek.com/666395/how-to-use-the-sed-command-on-linux/
 
 ### Make a reverse shell
 https://metahackers.pro/reverse-shells-101/
+https://oscp.infosecsanyam.in/shells/linux-reverse-shell-one-liner
 
 ### Tr
 https://www.computerhope.com/unix/utr.htm
