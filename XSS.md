@@ -1,4 +1,5 @@
 # Cheat Sheet
+* http://www.xss-payloads.com/
 * https://portswigger.net/web-security/cross-site-scripting/cheat-sheet
 * https://owasp.org/www-community/xss-filter-evasion-cheatsheet
 * http://seguretat.wiki.uoc.edu/index.php/XSS_Cheat_Sheet
