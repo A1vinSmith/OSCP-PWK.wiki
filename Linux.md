@@ -62,5 +62,8 @@ https://www.computerhope.com/unix/utr.htm
 
 `cat file | tr -d ' '` remove all the spaces within the file
 
+### Cat
+https://linuxhandbook.com/view-file-linux/
+`rev file | rev`
 
 
