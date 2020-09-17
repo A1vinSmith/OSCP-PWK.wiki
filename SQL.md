@@ -1,0 +1,19 @@
+### Payload Lists:
+1. https://github.com/payloadbox/sql-injection-payload-list 
+2. https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection 
+
+### Guides & Blogs:
+1. https://www.sqlinjection.net/
+2. http://pentestmonkey.net/cheat-sheet/sql-injection/mssql-sql-injection-cheat-sheet 
+3. https://github.com/trietptm/SQL-Injection-Payloads 
+4. https://pentestlab.blog/2012/12/24/sql-injection-authentication-bypass-cheat-sheet 
+5. https://resources.infosecinstitute.com/dumping-a-database-using-sql-injection/ 
+
+### Labs and practice:
+1. https://portswigger.net/web-security/sql-injection
+2. https://github.com/Audi-1/sqli-labs
+3. https://github.com/appsecco/sqlinjection-training-app
+4. https://tryhackme.com/room/gamezone 
+5. https://tryhackme.com/room/avengers
+6. https://tryhackme.com/room/uopeasy 
+7. https://tryhackme.com/room/jurassicpark 
