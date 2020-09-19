@@ -1,2 +1,1 @@
-# Commands 
-https://www.varonis.com/blog/netcat-commands/
+https://linuxize.com/post/netcat-nc-command-with-examples/
