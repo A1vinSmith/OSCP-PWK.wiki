@@ -9,6 +9,9 @@ https://hashcat.net/wiki/doku.php?id=example_hashes
 # Hashcat
 `hashcat -a 0 -m 1800 hash /usr/share/wordlists/rockyou.txt`
 
+# John the Ripper
+`--format=Raw-MD5`
+
 
 # Pipe
 ### base16 / hex
