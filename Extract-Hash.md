@@ -7,11 +7,15 @@ https://hashcat.net/wiki/doku.php?id=example_hashes
 
 
 # Hashcat
-https://countuponsecurity.files.wordpress.com/2016/09/jtr-cheat-sheet.pdf
+https://hashcat.net/wiki/doku.php?id=hashcat
+
+https://github.com/frizb/Hashcat-Cheatsheet
 
 `hashcat -a 0 -m 1800 hash /usr/share/wordlists/rockyou.txt`
 
 # John the Ripper
+https://countuponsecurity.files.wordpress.com/2016/09/jtr-cheat-sheet.pdf
+
 `--format=Raw-MD5`
 
 
