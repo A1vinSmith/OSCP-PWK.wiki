@@ -40,12 +40,12 @@ https://countuponsecurity.files.wordpress.com/2016/09/jtr-cheat-sheet.pdf
 
 * To generate a public key we use our previously generated private key:
 
-```openssl rsa -in private.key -pubout -out public.key```
+> ```openssl rsa -in private.key -pubout -out public.key```
 
 * Lets now encrypt a file (plaintext.txt) using our public key:
 
-```openssl rsautl -encrypt -pubin -inkey public.key -in plaintext.txt -out encrypted.txt```
+>```openssl rsautl -encrypt -pubin -inkey public.key -in plaintext.txt -out encrypted.txt```
 
 * Now, if we use our private key, we can decrypt the file and get the original message:
 
-```openssl rsautl -decrypt -inkey private.key -in encrypted.txt -out plaintext.txt```
+>```openssl rsautl -decrypt -inkey private.key -in encrypted.txt -out plaintext.txt```
