@@ -17,3 +17,7 @@
 5. https://tryhackme.com/room/avengers
 6. https://tryhackme.com/room/uopeasy 
 7. https://tryhackme.com/room/jurassicpark 
+
+### MySQL cheetsheet
+https://gist.github.com/bradtraversy/c831baaad44343cc945e76c2e30927b3
+https://gist.github.com/hofmannsven/9164408
