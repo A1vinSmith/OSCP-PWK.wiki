@@ -1,3 +1,6 @@
+# md5sum
+`md5sum hash.txt`
+
 # Websites
 ### Crack
 * https://simplycalc.com/index.php
