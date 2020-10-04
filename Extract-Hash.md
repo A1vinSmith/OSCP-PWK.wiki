@@ -36,8 +36,7 @@ https://countuponsecurity.files.wordpress.com/2016/09/jtr-cheat-sheet.pdf
 ### Asymmetric Encryption
 
 * To generate a private key we use the following command (8912 creates the key 8912 bits long):
-
-```openssl genrsa -aes256 -out private.key 8912```
+> ```openssl genrsa -aes256 -out private.key 8912```
 
 * To generate a public key we use our previously generated private key:
 
