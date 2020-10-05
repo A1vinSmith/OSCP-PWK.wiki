@@ -20,6 +20,10 @@ https://github.com/frizb/Hashcat-Cheatsheet
 https://countuponsecurity.files.wordpress.com/2016/09/jtr-cheat-sheet.pdf
 
 `--format=Raw-MD5`
+```
+$/usr/share/john/ssh2john.py encryptedKey > hash
+john --format=ssh hash
+```
 
 
 # Pipe
