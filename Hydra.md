@@ -6,6 +6,7 @@ https://github.com/A1vinSmith/Hydra-Cheatsheet
 
 ### ftp
 `hydra -t 4 -l dale -P rockyou.txt -vV $ip ftp`
+
 `-t 4` 4 Number of parallel connections per target
 
 ### ssh
