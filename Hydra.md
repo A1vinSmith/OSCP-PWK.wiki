@@ -5,14 +5,14 @@ https://github.com/A1vinSmith/Hydra-Cheatsheet
 `hydra -l molly -P rockyou.txt $ip http-post-form "/login:username=^USER^&password=^PASS^:F=incorrect" -V`
 
 ### ftp
-`hydra -t 4 -l dale -P rockyou.txt -vV 10.10.10.6 ftp`
+`hydra -t 4 -l dale -P rockyou.txt -vV $ip ftp`
 `-t 4` 4 Number of parallel connections per target
 
 ### ssh
 `hydra -l molly -P rockyou.txt $ip ssh -V `
 
 ### popup box
-`hydra -l bob -P rockyou.txt 10.10.104.245 http-get /protected`
+`hydra -l bob -P rockyou.txt $ip http-get /protected`
 
 The trick here is to separately set the IP and PATH
 
