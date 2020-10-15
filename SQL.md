@@ -1,3 +1,6 @@
+### General cheatsheet
+1. https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/
+
 ### Payload Lists:
 1. https://github.com/payloadbox/sql-injection-payload-list 
 2. https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection 
