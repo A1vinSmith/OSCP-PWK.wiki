@@ -18,4 +18,4 @@ https://github.com/A1vinSmith/Hydra-Cheatsheet
 The trick here is to separately set the IP and PATH
 
 ### Others
-If it's not working, try ZAP and Burp
+If it's not working, try ZAP, Burp or Wfuzz
