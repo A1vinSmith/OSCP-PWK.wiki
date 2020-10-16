@@ -18,6 +18,9 @@ touch "/var/www/html/--checkpoint=1"
 # Find what files current user could run as root
 `sudo -l`
 
+# cron is your friend 
+`cat /etc/crontab`
+
 # Get the log
 `./linpeas.sh | tee linlog.txt`
 
