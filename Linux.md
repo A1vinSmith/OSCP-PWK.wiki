@@ -41,6 +41,8 @@ grep -irn 'flag'
 `ps -aux`
 `ps aux`
 
+`ps aux | grep root`
+
 ### Switch to another user
 `su -l user`
 
