@@ -12,6 +12,9 @@ https://github.com/A1vinSmith/Hydra-Cheatsheet
 ### ssh
 `hydra -l molly -P rockyou.txt $ip ssh -V `
 
+### snmp
+`hydra -P rockyou.txt -v $ip snmp`
+
 ### popup box
 `hydra -l bob -P rockyou.txt $ip http-get /protected`
 
