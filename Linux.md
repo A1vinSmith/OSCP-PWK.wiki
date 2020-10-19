@@ -32,6 +32,8 @@ grep -irn 'flag'
 ### Find users
 `cat /etc/passwd | grep /bin/bash`
 
+`cat /etc/passwd | cut -d : -f 1`
+
 ### Find users hash
 `/etc/shadow`
 `find / -name '*shadow*' -exec ls -lt {} \; 2>/dev/null`
