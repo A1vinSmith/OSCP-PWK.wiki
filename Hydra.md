@@ -17,8 +17,8 @@
 
 The trick here is to separately set the IP and PATH
 
-### Brute Forcing SMB, LDAP
-`hydra -L users.txt -P rockyou.txt $ip smb/ldap2 -V -f`
+### Brute Forcing SMB, LDAP, POP3
+`hydra -L users.txt -P rockyou.txt $ip smb/ldap2/pop3 -V -f`
 
 ### Tips
 Try ZAP, Burp or Wfuzz as backup
