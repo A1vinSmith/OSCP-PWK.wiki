@@ -17,5 +17,5 @@
 
 The trick here is to separately set the IP and PATH
 
-### Others
-If it's not working, try ZAP, Burp or Wfuzz
+### Tips
+Try ZAP, Burp or Wfuzz as backup
