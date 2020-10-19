@@ -7,6 +7,9 @@ cat /proc/version
 dmesg | grep Linux
 ```
 
+### Check architecture
+`lscpu`
+
 ### Check Release
 ```
 /etc/lsb-release
