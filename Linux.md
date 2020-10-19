@@ -37,8 +37,9 @@ grep -irn 'flag'
 `find / -name '*shadow*' -exec ls -lt {} \; 2>/dev/null`
 `/var/shadow.bak`
 
-### List all progress
+### List all progress/service
 `ps -aux`
+`ps aux`
 
 ### Switch to another user
 `su -l user`
