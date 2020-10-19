@@ -3,7 +3,7 @@
 * https://www.tunnelsup.com/hash-analyzer/
 
 # md5sum
-`md5sum hash.txt`
+`md5sum hash.txt` also `sha1sum`
 
 # Websites
 ### Crack
