@@ -24,6 +24,11 @@ touch "/var/www/html/--checkpoint=1"
 # Find what files current user could run as root
 `sudo -l`
 
+# Run as another user
+* `sudo -u user command`
+* https://www.cyberciti.biz/open-source/command-line-hacks/linux-run-command-as-different-user/
+* https://www.oreilly.com/library/view/linux-security-cookbook/0596003919/ch05s03.html
+
 # cron is your friend 
 `cat /etc/crontab`
 
