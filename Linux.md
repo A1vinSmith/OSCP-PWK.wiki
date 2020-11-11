@@ -39,6 +39,14 @@ grep -irn 'flag'
 `find / -name '*shadow*' -exec ls -lt {} \; 2>/dev/null`
 `/var/shadow.bak`
 
+### File Read
+It reads data from files, it may be used to do privileged reads or disclose files outside a restricted file system.
+```
+LFILE=file_to_read
+base64 "$LFILE" | base64 --decode
+xxd "$LFILE" | xxd -r
+```
+
 ### List all progress/service
 `ps -aux`
 `ps aux`
