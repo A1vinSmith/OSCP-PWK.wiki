@@ -33,7 +33,7 @@ touch "/var/www/html/--checkpoint=1"
 `cat /etc/crontab`
 
 # Get the log
-`./linpeas.sh | tee linlog.txt`
+`./linpeas.sh | tee linlog.txt` or something else [pspy](https://github.com/DominicBreuker/pspy)
 
 # Dirty Trick
 ```
