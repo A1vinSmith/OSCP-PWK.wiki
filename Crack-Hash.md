@@ -37,9 +37,13 @@ john --format=ssh hash
 `xxd -r -p hash`
 
 ### base64
-`echo hash | base64 -d`
+`echo -n hash | base64 -d`
 `cat hash.txt | base64 -d`
 `base64 -d hash`
+
+```
+echo -n '{"company":"The Best Festival Company", "username":"santa"}' | xxd -p
+```
 
 # Asymmetric Encryption
 ### Openssl
