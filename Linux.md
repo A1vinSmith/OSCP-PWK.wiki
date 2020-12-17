@@ -92,4 +92,7 @@ https://www.computerhope.com/unix/utr.htm
 * https://www.garykessler.net/library/file_sigs.html
 * https://en.wikipedia.org/wiki/List_of_file_signatures
 
-
+### How many services are listening on the target system on all interfaces? (Not on localhost and IPv4 only)
+```
+netstat -tunleep4 | grep -v "127.0.0" | awk '{print $6}' | grep LISTEN | wc -l
+```
