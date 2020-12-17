@@ -34,6 +34,11 @@ grep -irn 'flag'
 
 `cat /etc/passwd | cut -d : -f 1`
 
+### Find files
+```
+find / -type f -name *.conf -user root -size +25k -size -28k -newermt 2020-03-03 -exec ls -al {} \; 2>/dev/null
+```
+
 ### Find users hash
 `/etc/shadow`
 `find / -name '*shadow*' -exec ls -lt {} \; 2>/dev/null`
