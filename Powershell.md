@@ -35,4 +35,4 @@ Get-Content -Path file.txt | Measure-Object -Word
 ```
 Get-ChildItem -File -Hidden -ErrorAction SilentlyContinue
 ```
-
+https://github.com/A1vinSmith/OSCP-PWK/blob/master/Hacking%20with%20Powershell.md
