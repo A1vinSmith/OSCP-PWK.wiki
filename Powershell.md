@@ -35,4 +35,11 @@ Get-Content -Path file.txt | Measure-Object -Word
 ```
 Get-ChildItem -File -Hidden -ErrorAction SilentlyContinue
 ```
+
+### View ADS using
+```
+Get-Item -Path file.exe -Stream *
+```
+
+
 https://github.com/A1vinSmith/OSCP-PWK/blob/master/Hacking%20with%20Powershell.md
