@@ -31,7 +31,9 @@ Set-Location -Path c:\users\administrator\desktop
 ```
 Get-Content -Path file.txt | Measure-Object -Word
 ```
-
+```
+more '.\ba la bala.xxx'
+```
 ```
 Get-ChildItem -File -Hidden -ErrorAction SilentlyContinue
 ```
