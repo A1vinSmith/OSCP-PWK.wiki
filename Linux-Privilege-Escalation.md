@@ -45,6 +45,7 @@ locate password | more
 ```
 
 # Expand knowledge
+* https://www.hackingarticles.in/lxd-privilege-escalation/
 * https://github.com/netbiosX/Checklists/blob/master/Linux-Privilege-Escalation.md
 * https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Linux%20-%20Privilege%20Escalation.md
 * https://sushant747.gitbooks.io/total-oscp-guide/privilege_escalation_-_linux.html
