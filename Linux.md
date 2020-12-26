@@ -4,6 +4,7 @@ https://phoenixnap.com/kb/check-linux-kernel-version
 uname -a
 hostnamectl
 cat /proc/version
+cat /etc/issue
 dmesg | grep Linux
 ```
 
