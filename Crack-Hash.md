@@ -40,6 +40,9 @@ john --format=ssh hash
 `echo -n hash | base64 -d`
 `cat hash.txt | base64 -d`
 `base64 -d hash`
+```
+echo <base64> | base64 -d -w 0 > x.zip
+```
 
 ```
 echo -n '{"company":"The Best Festival Company", "username":"santa"}' | xxd -p
