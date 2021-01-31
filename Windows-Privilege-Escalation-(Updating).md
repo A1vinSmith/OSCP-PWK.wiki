@@ -6,6 +6,8 @@ sudo python3 secretsdump.py spookysec.local/user@spookysec.local # spookysec.loc
 sudo python3 secretsdump.py user@spookysec.local # It also can be omitted
 ```
 
+***
+
 # With Metasploit
 
 * https://blog.razrsec.uk/steel-mountain-walkthrough/
