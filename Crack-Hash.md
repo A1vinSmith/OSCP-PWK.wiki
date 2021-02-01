@@ -5,11 +5,11 @@
 # md5sum
 `md5sum hash.txt` also `sha1sum`
 
-# Websites
-### Crack
+# Online Resources
+### Cracker
 * https://simplycalc.com/index.php
 * https://crackstation.net
-### Hash Examplse
+### Hash Example
 https://hashcat.net/wiki/doku.php?id=example_hashes
 
 
