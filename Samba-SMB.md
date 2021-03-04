@@ -7,5 +7,8 @@
 ### Connect to a share
 ```smbclient \\\\10.10.1.228\\Sharename -U=svc-admin%'pw'```
 
+### Brute force via CrackmapexecPermalink
+`crackmapexecPermalink smb target -u user/file -p rockyou.txt`
+
 ### Alternative
 https://github.com/CiscoCXSecurity/enum4linux
