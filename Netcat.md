@@ -1,3 +1,9 @@
+### First, check whether or not this target is allowed to connect
+```
+tcpdump -i tun0 icmp
+ip -a link
+```
+
 * https://linuxize.com/post/netcat-nc-command-with-examples/
 * https://nakkaya.com/2009/04/15/using-netcat-for-file-transfers/
 
