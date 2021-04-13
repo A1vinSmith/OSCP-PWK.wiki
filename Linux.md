@@ -62,6 +62,9 @@ xxd "$LFILE" | xxd -r
 ### Switch to another user
 `su -l user`
 
+### Run as another user
+`sudo -u user2 /bin/bash -p`
+
 ### Sed
 https://www.howtogeek.com/666395/how-to-use-the-sed-command-on-linux/
 
