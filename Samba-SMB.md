@@ -9,6 +9,7 @@
 
 ### Brute force via CrackmapexecPermalink
 `crackmapexec smb target -u user/file -p rockyou.txt`
+
 https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials,-NULL-Sessions,-PtH-Attacks
 
 ### Alternative
