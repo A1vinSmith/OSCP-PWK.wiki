@@ -38,3 +38,6 @@ rlwrap nc -nvlp 4242
 `net users`
 ##### get details
 `net user bob`
+
+### Compile c/c++
+`x86_64-w64-mingw32-gcc -o shell.exe ProgramName.c`
