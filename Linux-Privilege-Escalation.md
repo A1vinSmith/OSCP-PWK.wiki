@@ -8,6 +8,7 @@ https://tryhackme.com/room/linuxprivesc
 ### Search for SUID files and exploit
 * Search `find / -perm /4000 2>/dev/null` or  `find / -perm -u=s -type f 2>/dev/null`
 * Exploit `ls -l /bin/bash` `/bin/bash -p`
+* `apt list --upgradable`
 
 # Exploit tar wildcards
 https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/
