@@ -13,3 +13,8 @@
 `nmap -T4 -p- <target IP>`
 ### Then check the specific port
 `nmap -A -p <open ports> <IP>`
+
+```
+ports=$(nmap -p- --min-rate=1000 -T1 <MACHINE IP> | grep ^[0-9] | cut -d '/' -f 1 | tr '\n' ',' | sed s/,$//)
+nmap -p$ports -sC -sV -oA hooray <MACHINE IP>
+```
