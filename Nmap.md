@@ -2,6 +2,7 @@
 * https://stationx-public-download.s3.us-west-2.amazonaws.com/nmap_cheet_sheet_v7.pdf
 * https://s3-us-west-2.amazonaws.com/stationx-public-download/nmap_cheet_sheet_0.6.pdf
 * https://null-byte.wonderhowto.com/how-to/easily-detect-cves-with-nmap-scripts-0181925/
+* https://securitytrails.com/blog/nmap-vulnerability-scan
 
 
 ## Fast scan
