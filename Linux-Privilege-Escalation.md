@@ -52,3 +52,4 @@ locate password | more
 * https://sushant747.gitbooks.io/total-oscp-guide/privilege_escalation_-_linux.html
 * https://payatu.com/guide-linux-privilege-escalation
 * https://null-byte.wonderhowto.com/how-to/find-exploit-suid-binaries-with-suid3num-0215789/
+* https://github.com/mzet-/linux-exploit-suggester
