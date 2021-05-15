@@ -13,6 +13,10 @@ xfreerdp /dynamic-resolution +clipboard /cert:ignore /v:IP /u:USER /p:'Password'
 ### File Transfer
 https://www.hackingarticles.in/file-transfer-cheatsheet-windows-and-linux/
 
+or 
+
+https://academy.hackthebox.eu/module/24
+
 ### Using kerbrute userenum to enumerate valid domain usernames via Kerberos
 `kerbrute userenum -d spookysec.local --dc spookysec.local userlist.txt -t 100`
 
