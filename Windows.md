@@ -17,7 +17,8 @@ https://www.hackingarticles.in/file-transfer-cheatsheet-windows-and-linux/
 `kerbrute userenum -d spookysec.local --dc spookysec.local userlist.txt -t 100`
 
 ### Listening on the box / Reverse ping listener
-`tcpdump -i utun4 icmp`
+`tcpdump -i utun4 icmp` or like `sudo tcpdump -i tun0 icmp`.
+when doing this. ping different from linux. `ping -n 5 ip`. `n` is count here not `c`
 
 ### Getting reverse shell
 ##### uploading via powershell & curl
