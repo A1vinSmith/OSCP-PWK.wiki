@@ -10,7 +10,7 @@ https://www.lemoda.net/windows/windows2unix/windows2unix.html
 xfreerdp /dynamic-resolution +clipboard /cert:ignore /v:IP /u:USER /p:'Password'
 ```
 
-### File upload
+### File Transfer
 https://www.hackingarticles.in/file-transfer-cheatsheet-windows-and-linux/
 
 ### Using kerbrute userenum to enumerate valid domain usernames via Kerberos
