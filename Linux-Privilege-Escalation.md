@@ -36,6 +36,8 @@ touch "/var/www/html/--checkpoint=1"
 
 https://crontab-generator.org/
 
+https://crontab.guru/
+
 # Get the log
 `./linpeas.sh | tee linlog.txt` or something else [pspy](https://github.com/DominicBreuker/pspy)
 
