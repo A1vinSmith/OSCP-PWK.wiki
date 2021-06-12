@@ -32,7 +32,9 @@ touch "/var/www/html/--checkpoint=1"
 * https://www.oreilly.com/library/view/linux-security-cookbook/0596003919/ch05s03.html
 
 # cron is your friend 
-`cat /etc/crontab`
+`cat /etc/crontab` `crontabs` `crontab -e`
+
+https://crontab-generator.org/
 
 # Get the log
 `./linpeas.sh | tee linlog.txt` or something else [pspy](https://github.com/DominicBreuker/pspy)
