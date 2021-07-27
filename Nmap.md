@@ -19,3 +19,9 @@
 ports=$(nmap -p- --min-rate=1000 -T1 <MACHINE IP> | grep ^[0-9] | cut -d '/' -f 1 | tr '\n' ',' | sed s/,$//)
 nmap -p$ports -sC -sV -oA hooray <MACHINE IP>
 ```
+
+## --script
+default `-sC` sometimes can be blind. try `--script vuln` or others
+https://nmap.org/book/man-nse.html
+
+https://nmap.org/nsedoc/scripts/
