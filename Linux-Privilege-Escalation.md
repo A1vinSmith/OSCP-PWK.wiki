@@ -10,6 +10,7 @@ https://tryhackme.com/room/linuxprivesc
 * Find all U&G `find / -type f -a \( -perm -u+s -o -perm -g+s \) -exec ls -l {} \; 2> /dev/null`
 * Exploit `ls -l /bin/bash` `/bin/bash -p`
 * `apt list --upgradable`
+* Worth to mention, try both with/without `sudo`. Like `nmap --interactive`
 
 # Exploit tar wildcards
 https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/
