@@ -22,6 +22,7 @@ nmap -p$ports -sC -sV -oA hooray <MACHINE IP>
 
 ## --script
 default `-sC` sometimes can be blind. try `--script vuln` or others
+
 https://nmap.org/book/man-nse.html
 
 https://nmap.org/nsedoc/scripts/
