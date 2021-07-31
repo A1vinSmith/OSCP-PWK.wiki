@@ -19,6 +19,7 @@ https://www.revshells.com/
 
 ### List payloads
 `msfvenom --list payloads`
+`msfvenom -l | grep windows`
 
 # Others
 ### Shikata Ga Nai
