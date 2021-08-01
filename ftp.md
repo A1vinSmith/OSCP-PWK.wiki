@@ -1,1 +1,1 @@
-`ls -la` astonishing
+`ls -la` is astonishing.
