@@ -20,6 +20,5 @@ https://www.revshells.com/
 `msfvenom --list payloads`
 `msfvenom -l | grep windows`
 
-# Others
-### Shikata Ga Nai
+# Shikata Ga Nai, encoder for x86
 https://security.stackexchange.com/questions/130256/what-is-shikata-ga-nai
