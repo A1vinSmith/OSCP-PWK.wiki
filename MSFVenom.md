@@ -1,6 +1,6 @@
 # Cheat Sheet
 https://redteamtutorials.com/2018/10/24/msfvenom-cheatsheet/
-# Or better
+# Or take it easy
 https://www.revshells.com/
 
 # Samples
