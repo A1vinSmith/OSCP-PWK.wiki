@@ -5,4 +5,4 @@
 `sessions`
 
 ### Privilege Escalation
-search suggester
+`search suggester`
