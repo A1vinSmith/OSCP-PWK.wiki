@@ -40,8 +40,10 @@ https://crontab-generator.org/
 
 https://crontab.guru/
 
-# Get the log
-`./linpeas.sh | tee linlog.txt` or something else [pspy](https://github.com/DominicBreuker/pspy)
+# Tools with the log
+* `./linpeas.sh | tee linlog.txt` 
+* [pspy](https://github.com/DominicBreuker/pspy)
+* `ps -ef | grep root`
 
 # Dirty Trick
 ```
