@@ -2,7 +2,12 @@
 https://tryhackme.com/room/linuxprivesc
 
 # History
-`history` for checking users, architecture and services
+checking users, architecture and services.
+```
+history
+cat ~/.bash_history 
+```
+
 
 # Exploiting SUID Executables(bash, binary)
 ### Search for SUID files and exploit
