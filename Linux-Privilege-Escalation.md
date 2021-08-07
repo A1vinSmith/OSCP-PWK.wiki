@@ -8,7 +8,6 @@ history
 cat ~/.bash_history 
 ```
 
-
 # Exploiting SUID Executables(bash, binary)
 ### Search for SUID files and exploit
 * Search `find / -perm /4000 2>/dev/null` or  `find / -perm -u=s -type f 2>/dev/null`
@@ -29,11 +28,8 @@ touch "/var/www/html/--checkpoint=1"
 # Login with another user
 `su user`
 
-# Find what files current user could run as root
-`sudo -l`
-
 # Run as another user
-* `sudo -u user command`
+* `sudo -u user command` or `sudo -l`
 * https://www.cyberciti.biz/open-source/command-line-hacks/linux-run-command-as-different-user/
 * https://www.oreilly.com/library/view/linux-security-cookbook/0596003919/ch05s03.html
 
