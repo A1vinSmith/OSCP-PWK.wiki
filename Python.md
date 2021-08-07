@@ -9,7 +9,7 @@ https://github.com/A1vinSmith/arbitrary-python
 
 # Http server
 ### Python2
-`python -m SimpleHTTPServer 80` The default port is 80
+`python -m SimpleHTTPServer 80`
 ### Python3
 `python3 -m http.server` The default port is 8000
 
