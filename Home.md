@@ -6,3 +6,9 @@
 
 ### ReverseShell, Alternative to swissPayload everything
 * https://highon.coffee/blog/reverse-shell-cheat-sheet/
+
+### For THM writeups
+https://shishirsubedi.com.np/categories/#thm
+
+### For HTB writeups
+https://0xdf.gitlab.io/
