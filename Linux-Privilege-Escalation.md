@@ -23,6 +23,11 @@ cat ~/.bash_history
 * Exploit `ls -l /bin/bash` `/bin/bash -p`
 * `apt list --upgradable`
 * Worth to mention, try both with/without `sudo`. Like `nmap --interactive`
+### Capability
+```
+getcap -r / 2>/dev/null
+ls -al /usr/bin/ | grep -i suid-binary
+```
 
 # Exploit tar wildcards
 https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/
