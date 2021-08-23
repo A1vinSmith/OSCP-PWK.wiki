@@ -1,4 +1,4 @@
-### The magic 0
+### Magic Zero
 `/data/0`
 
 ### Curl
@@ -8,3 +8,8 @@
 
 curl -i $ip -X OPTIONS
 ```
+
+### Apache Tomcat
+'manager', 'host-manager', 'ROOT' or 'examples' as first entry.
+
+Then try recursive-depth fuzz for something like `status`
