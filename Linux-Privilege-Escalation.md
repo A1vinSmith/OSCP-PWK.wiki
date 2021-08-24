@@ -1,4 +1,5 @@
-# Awesome lab and cheatsheet
+# Awesome lab and cheat-sheet
+https://tryhackme.com/room/linuxprivescarena
 https://tryhackme.com/room/linuxprivesc
 
 # History
