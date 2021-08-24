@@ -13,4 +13,10 @@ curl -i url -X OPTIONS
 'manager', 'host-manager', 'ROOT' or 'examples' as first entry.
 
 Then try recursive-depth fuzz for something like `status`
-##### path traversal
+##### Path Traversal
+https://www.acunetix.com/vulnerabilities/web/tomcat-path-traversal-via-reverse-proxy-mapping/
+
+https://book.hacktricks.xyz/pentesting/pentesting-web/tomcat#double-url-encode
+
+##### AJP
+https://github.com/hypn0s/AJPy
