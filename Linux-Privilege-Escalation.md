@@ -15,7 +15,7 @@ cat ~/.bash_history
 ls -alh /home/user -> .sth_customized
 ```
 
-# Exploiting SUID Executables(bash, binary)
+# Exploiting SUID Executable(bash, binaries)
 ### Search for SUID files and exploit
 * Search `find / -perm /4000 2>/dev/null` or  `find / -perm -u=s -type f 2>/dev/null`
 * Find all U&G `find / -type f -a \( -perm -u+s -o -perm -g+s \) -exec ls -l {} \; 2> /dev/null`
