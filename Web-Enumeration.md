@@ -13,3 +13,4 @@ curl -i url -X OPTIONS
 'manager', 'host-manager', 'ROOT' or 'examples' as first entry.
 
 Then try recursive-depth fuzz for something like `status`
+##### path traversal
