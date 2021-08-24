@@ -12,6 +12,7 @@ cat ~/.bash_history
 ```
 /opt
 /dev/shm
+ls -alh /home/user -> .sth_customized
 ```
 
 # Exploiting SUID Executables(bash, binary)
