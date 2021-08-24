@@ -57,6 +57,9 @@ touch /var/www/html/--checkpoint=1
 `cat /etc/crontab` `crontabs` `crontab -e`
 or `ps -aux` for running process
 
+### Symlink indirect exploit
+`ln -s /home/user/.ssh /writable/path/under/cron
+
 https://crontab-generator.org/
 
 https://crontab.guru/
