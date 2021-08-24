@@ -2,8 +2,8 @@
 * https://hashes.com/en/tools/hash_identifier
 * https://www.tunnelsup.com/hash-analyzer/
 
-# md5sum
-`md5sum hash.txt` also `sha1sum`
+# SUM
+`md5sum` `sha1sum`
 
 # Online Resources
 ### Cracker
