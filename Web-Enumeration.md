@@ -4,9 +4,9 @@
 ### Curl
 ```
 -X, --request <command> Specify request command to use
--i, --include       Include protocol response headers in the output
+-i, --include           Include protocol response headers in the output
 
-curl -i $ip -X OPTIONS
+curl -i url -X OPTIONS
 ```
 
 ### Apache Tomcat
