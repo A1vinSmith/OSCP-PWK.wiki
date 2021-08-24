@@ -44,15 +44,12 @@ touch "/absolute/path/that/writable/--checkpoint-action=exec=sh shell.sh"
 touch "/var/www/html/--checkpoint=1"
 ```
 
-# Login with another user
-`su user`
-
 # Run as another user
 * `sudo -u user command` or `sudo -l`
 * https://www.cyberciti.biz/open-source/command-line-hacks/linux-run-command-as-different-user/
 * https://www.oreilly.com/library/view/linux-security-cookbook/0596003919/ch05s03.html
 
-# cron is your friend 
+# Cron is your friend 
 `cat /etc/crontab` `crontabs` `crontab -e`
 or `ps -aux` for running process
 
