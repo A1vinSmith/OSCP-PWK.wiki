@@ -54,6 +54,7 @@ touch "/absolute/path/that/writable/--checkpoint=1"
 
 # cron is your friend 
 `cat /etc/crontab` `crontabs` `crontab -e`
+or `ps -aux` for running process
 
 https://crontab-generator.org/
 
