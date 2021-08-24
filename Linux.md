@@ -18,9 +18,6 @@ dmesg | grep Linux
 /etc/os-release
 ```
 
-### Check sha1 hash
-`sha1sum file`
-
 ### Find ip among files
 `grep -rn '[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}\.[0-9]\{1,3\}'`
 
