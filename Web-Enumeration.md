@@ -10,7 +10,7 @@ curl -i url -X OPTIONS
 ```
 
 ### Apache Tomcat
-'manager', 'host-manager', 'ROOT' or 'examples' as first entry.
+`manager`, `host-manager`, `ROOT` or `examples` as first entry
 
 Then try recursive-depth fuzz for something like `status`
 ##### Path Traversal
