@@ -12,7 +12,7 @@ curl -i url -X OPTIONS
 ### Apache Tomcat
 `manager`, `host-manager`, `ROOT` or `examples` as first entry
 
-Then try recursive-depth fuzz for something like `status`
+Then try recursive-depth fuzz for something like `status`, `jmxproxy`
 ##### Path Traversal
 https://www.acunetix.com/vulnerabilities/web/tomcat-path-traversal-via-reverse-proxy-mapping/
 
