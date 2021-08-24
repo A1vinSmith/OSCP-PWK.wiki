@@ -1,6 +1,9 @@
 # Awesome lab and cheat-sheet
-https://tryhackme.com/room/linuxprivescarena
+https://book.hacktricks.xyz/linux-unix/privilege-escalation
+
 https://tryhackme.com/room/linuxprivesc
+https://tryhackme.com/room/linuxprivescarena
+
 
 # History
 checking users, architecture and services.
