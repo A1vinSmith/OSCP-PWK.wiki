@@ -2,8 +2,8 @@
 https://book.hacktricks.xyz/linux-unix/privilege-escalation
 
 https://tryhackme.com/room/linuxprivesc
-https://tryhackme.com/room/linuxprivescarena
 
+https://tryhackme.com/room/linuxprivescarena
 
 # History
 checking users, architecture and services.
