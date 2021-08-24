@@ -27,4 +27,8 @@ https://github.com/hypn0s/AJPy
 http://Apache.Tomcat/manager/jmxproxy/..;/html
 https://Apache.Tomcat/manager/status/..;/html
 ```
+```
+POST /manager/status/..;/html/upload...
+POST /manager/jmxproxy/..;/html/upload...
+```
 https://book.hacktricks.xyz/pentesting/pentesting-web/tomcat#rce
