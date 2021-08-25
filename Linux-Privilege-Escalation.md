@@ -86,3 +86,6 @@ locate password | more
 * https://payatu.com/guide-linux-privilege-escalation
 * https://null-byte.wonderhowto.com/how-to/find-exploit-suid-binaries-with-suid3num-0215789/
 * https://github.com/mzet-/linux-exploit-suggester
+
+# Beyond OSCP which i believe
+https://www.hackingarticles.in/linux-for-pentester-apt-privilege-escalation/
