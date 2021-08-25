@@ -8,7 +8,7 @@
 ```smbclient \\\\10.10.1.228\\Sharename -U=svc-admin%'pw'```
 
 ### Brute force via CrackmapexecPermalink
-`crackmapexec smb <IP> -u user/file -p rockyou.txt`
+`crackmapexec smb <IP> -d <DOMAIN> -u user/file -p rockyou.txt`
 
 https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials,-NULL-Sessions,-PtH-Attacks
 
