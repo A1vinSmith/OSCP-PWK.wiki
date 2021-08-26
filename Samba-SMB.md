@@ -10,6 +10,11 @@
 * `smbmap -R Share\Path -H <IP> --depth 10`
 * `smbmap -R Replication -H active.htb --depth 10`
 
+### Download without connect
+```
+smbmap -R Replication -H active.htb -A Groups.xml -q --depth 10
+```
+
 ### Connect to a share (`-U` is optional)
 ```smbclient \\\\10.10.1.228\\Sharename -U=svc-admin%'pw'```
 
