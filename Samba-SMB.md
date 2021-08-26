@@ -14,6 +14,8 @@
 ```
 smbmap -R Replication -H active.htb -A Groups.xml -q --depth 10
 ```
+##### just in case not downloaded under working directory
+`updatedb && locate Groups.xml`
 
 ### Connect to a share (`-U` is optional)
 ```smbclient \\\\10.10.1.228\\Sharename -U=svc-admin%'pw'```
