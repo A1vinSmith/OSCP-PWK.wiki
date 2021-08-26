@@ -32,3 +32,9 @@ POST /manager/status/..;/html/upload...
 POST /manager/jmxproxy/..;/html/upload...
 ```
 https://book.hacktricks.xyz/pentesting/pentesting-web/tomcat#rce
+
+### Ffuf POST
+##### Copy from repeater save to a file
+```
+ffuf -X POST -request saved.txt -w /usr/share/wordlists/seclists/Fuzzing/SQLi/quick-SQLi.txt:PARAM1 -w /usr/share/wordlists/seclists/Fuzzing/SQLi/quick-SQLi.txt:PARAM2 -t 200 -c -mode pitchfork -mc all -request-proto http
+```
