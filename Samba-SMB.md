@@ -6,6 +6,10 @@
 * ```smbclient -L 10.10.1.X -U=svc-admin%'password'```
 * `smbmap -H active.htb`
 
+### List share contents
+* `smbmap -R Share\Path -H <IP> --depth 10`
+* `smbmap -R Replication -H active.htb --depth 10`
+
 ### Connect to a share (`-U` is optional)
 ```smbclient \\\\10.10.1.228\\Sharename -U=svc-admin%'pw'```
 
