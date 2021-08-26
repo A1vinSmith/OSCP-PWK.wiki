@@ -25,3 +25,28 @@ https://github.com/CiscoCXSecurity/enum4linux
 ```
 enum4linux -a -M -l -d <IP> 2>&1 | tee "/home/user/scans/enum4linux.txt"
 ```
+
+### Exploit SMB cron mail
+```
+#!/usr/bin/env python3 
+import smtplib
+
+host = '127.0.0.1'
+port = 25
+
+From = 'send@domain.alvin'
+To = 'to@domain.alvin'
+
+Message = '''\
+		Subject: HI ALVIN
+'''
+
+try:
+	io = smtplib.SMTP(host,port)
+	io.ehlo()
+	io.sendmail(From,To,Message)
+except Exceptions as e:
+	print (e)
+finally:
+	io.quit()
+```
