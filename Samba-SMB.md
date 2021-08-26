@@ -2,10 +2,9 @@
 
 * ```smbget -R smb://10.10.210.209/milesdyson/notes/important.txt -U=milesdyson%')s{A&2Z=F^n_E.B`' ```
 
-## All below `-U` are optional
-### Get Sharenames
+### Get Sharenames (`-U` is optional)
 ```smbclient -L 10.10.1.X -U=svc-admin%'password'```
-### Connect to a share
+### Connect to a share (`-U` is optional)
 ```smbclient \\\\10.10.1.228\\Sharename -U=svc-admin%'pw'```
 
 ### Brute force via CrackmapexecPermalink
