@@ -35,3 +35,12 @@ export TERM=xterm // give us access to term commands such as clear.
 4. Press CTRL+Z to put the shell in the background. Next, type this command in the same window: `stty raw -echo;fg`. This will bring your shell back to the foreground with a fully interactive experience. This does two things: first, it turns off our own terminal echo (which gives us access to tab autocompletes, the arrow keys, and Ctrl + C to kill processes). It then foregrounds the shell, thus completing the process.
 
 ps: Note that if the shell dies, any input in your own terminal will not be visible (as a result of having disabled terminal echo). To fix this, type reset and press enter.
+
+# Handle Hex
+```
+0x2f6574632f686f73746e616d65
+print(bytes.fromhex('2f6574632f686f73746e616d65'))
+
+0x20
+print(bytes.fromhex('20'))
+```
