@@ -5,4 +5,4 @@ scp file.txt remote_username@10.10.0.2:/remote/directory
 ```
 
 ### Config
-`cat /etc/ssh/sshd_config`
+`ls -lh /etc/ssh/sshd_config`
