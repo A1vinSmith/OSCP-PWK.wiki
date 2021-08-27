@@ -24,3 +24,9 @@ pty.spawn("/bin/bash")
 ##### File transfer and others
 * https://linuxize.com/post/netcat-nc-command-with-examples/
 * https://nakkaya.com/2009/04/15/using-netcat-for-file-transfers/
+###### Bonus: nc file transfer can bypass password credentials
+```
+wget http://david:Nowonly4me@10.10.10.165/~david/protected-file-area/backup-ssh-identity-files.tgz
+nc won't need Nowonly4me
+```
+
