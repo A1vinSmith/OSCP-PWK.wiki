@@ -98,4 +98,4 @@ https://www.hackingarticles.in/linux-for-pentester-apt-privilege-escalation/
 https://gtfobins.github.io/gtfobins/journalctl/
 The trick here is that `journalctrl` will output to stdout if it can fit onto the current page, but into less if it can’t. Since I’m running it with -n 5, that means only five lines come out, so I need to shrink my terminal to smaller than 5 lines, and I’ll get sent into less, still as root.
 
-I’ll start with a small terminal, and run the command as I can as root:
+Start with a small terminal or `stty rows 3`
