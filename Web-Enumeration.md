@@ -40,4 +40,6 @@ ffuf -X POST -request saved.txt -w /usr/share/wordlists/seclists/Fuzzing/SQLi/qu
 ```
 
 ### Try not to look over
-Even 403 can give you exploitable service version sometimes
+* Even 403 can give you exploitable service version sometimes
+* Nmap could provide some service version even it's not exploitable
+* /var/SERVICE_NAME/conf Look into the config files if common ways are not working
