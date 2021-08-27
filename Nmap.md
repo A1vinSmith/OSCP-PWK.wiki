@@ -19,6 +19,10 @@
 ports=$(nmap -p- --min-rate=1000 -T1 <MACHINE IP> | grep ^[0-9] | cut -d '/' -f 1 | tr '\n' ',' | sed s/,$//)
 nmap -p$ports -sC -sV -oA hooray <MACHINE IP>
 ```
+### Or do it in one command
+```
+nmap -p- -T4 --min-rate=1000 -sC -sV postman.htb
+```
 
 ## --script
 default `-sC` can be blind sometimes. try `--script vuln` or other advanced params.
