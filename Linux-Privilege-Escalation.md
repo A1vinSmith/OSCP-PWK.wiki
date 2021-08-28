@@ -54,7 +54,7 @@ touch /var/www/html/--checkpoint=1
 * https://www.oreilly.com/library/view/linux-security-cookbook/0596003919/ch05s03.html
 
 # Cron is your friend 
-`cat /etc/crontab` `crontabs` `crontab -e`
+`cat /etc/crontab` `crontabs` `crontab -e` `crontab -l`
 or `ps -aux` for running process
 
 ### Symlink indirect exploit
