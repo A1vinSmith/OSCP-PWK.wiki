@@ -6,7 +6,9 @@
 
 
 ## Fast scan
-`nmap -p- -v --min-parallelism 100 <machine IP>`
+`nmap -p- -v  --min-rate=1000 -T4 <IP>`
+
+`nmap -p- -v --min-parallelism 100 --min-rate=1000 -T4 <IP>`
 
 
 ## Full scan
