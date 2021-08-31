@@ -1,1 +1,0 @@
-`ls -la` is astonishing. But the same thing you can't do it in smb
