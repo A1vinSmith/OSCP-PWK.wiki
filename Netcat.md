@@ -21,3 +21,5 @@ nc -w 3 <IP> 1234 < out.file
 
 ### authbind to make nc better
 `authbind nc -lnvp 80` https://en.wikipedia.org/wiki/Authbind
+
+Please also bear in mind that authbind can be used everywhere. e.g.`authbind python -m pyftpdlib -p21 -w` 
