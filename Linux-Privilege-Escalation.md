@@ -39,6 +39,10 @@ user@debian:~$ PATH=.:$PATH /usr/local/bin/suid-env
 getcap -r / 2>/dev/null
 ls -al /usr/bin/ | grep -i suid-binary
 ```
+or specific a user
+```
+grep 'marcus' /etc -R 2>/dev/null
+```
 
 # Exploit tar wildcards
 https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/
