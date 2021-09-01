@@ -11,6 +11,7 @@ wfuzz -c -z range,1-65535 --hl 2 http://10.129.1.117:60000/url.php?path=http://l
 ```
 
 ##### Samples POST
+`-d` for post data
 ```
 wfuzz -c -z file,names.txt --hh 7074 -d "username=FUZZ&password=whatev" http://10.129.1.83/login.php
 ```
