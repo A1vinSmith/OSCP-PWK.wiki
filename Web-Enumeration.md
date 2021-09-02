@@ -51,3 +51,5 @@ ffuf -X POST -request saved.txt -w /usr/share/wordlists/seclists/Fuzzing/SQLi/qu
 gobuster vhost -u horizontall.htb -w list.txt
 ffuf -w list.txt:FUZZ -u http://horizontall.htb -H 'Host: FUZZ.horizontall.htb'
 ```
+##### try DNS mode when above two not working for 10-15mins
+`gobuster dns -d horizontall.htb -w list.txt`
