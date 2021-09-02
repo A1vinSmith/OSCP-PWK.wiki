@@ -68,6 +68,12 @@ https://crontab-generator.org/
 
 https://crontab.guru/
 
+### Before the Tools
+##### Check running process
+```
+netstat -tunleep4 | grep "127.0.0.1"
+```
+
 # Tools with the log
 * `./linpeas.sh | tee linlog.txt` 
 * [pspy](https://github.com/DominicBreuker/pspy)
