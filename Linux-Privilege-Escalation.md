@@ -68,11 +68,18 @@ https://crontab-generator.org/
 
 https://crontab.guru/
 
-### Before the Tools
-##### Check running process
+# Before the Tools
+### Check running process
 ```
 netstat -tunleep4 | grep "127.0.0.1"
 ```
+### Port forwarding
+Find a folder includes something like `.bashrc` or `.cache` to put the `id_rsa.pub` into the `.ssh/authorized_keys`
+```
+ssh strapi@horizontall.htb -i .ssh/id_rsa -L 8080:127.0.0.1:8000
+```
+
+Then you can open 8080 on your kali to see what happening on target's 8000
 
 # Tools with the log
 * `./linpeas.sh | tee linlog.txt` 
