@@ -43,3 +43,9 @@ ffuf -X POST -request saved.txt -w /usr/share/wordlists/seclists/Fuzzing/SQLi/qu
 * Even 403 can give you exploitable service version sometimes
 * Nmap could provide some service version even it's not exploitable
 * /var/SERVICE_NAME/conf Look into the config files if common ways are not working
+
+### VHOST
+```
+gobuster vhost -u horizontall.htb -w list.txt
+ffuf -w list.txt:FUZZ -u http://horizontall.htb -H 'Host: FUZZ.horizontall.htb'
+```
