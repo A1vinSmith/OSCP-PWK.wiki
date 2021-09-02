@@ -77,10 +77,10 @@ netstat -tunleep4 | grep "127.0.0.1"
 ### Port forwarding
 Find a folder includes something like `.bashrc` or `.cache` to put the `id_rsa.pub` into the `.ssh/authorized_keys`
 ```
-ssh strapi@horizontall.htb -i .ssh/id_rsa -L 8080:127.0.0.1:8000
+ssh strapi@horizontall.htb -i .ssh/id_rsa -L 8080:127.0.0.1:8443
 ```
 
-Then you can open 8080 on your kali to see what happening on target's 8000
+Then you can open 8080 on your kali to see what happening on target's 8443. Interesting thing: Try HTTPS when you see 443. `https://localhost:8080`
 
 # Tools with the log
 * `./linpeas.sh | tee linlog.txt` 
