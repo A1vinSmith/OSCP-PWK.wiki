@@ -71,6 +71,7 @@ https://crontab.guru/
 # Before the Tools
 ### Check running process
 ```
+netstat -tunlp
 netstat -tunleep4 | grep "127.0.0.1"
 ```
 ### Port forwarding
