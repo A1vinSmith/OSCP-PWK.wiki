@@ -38,6 +38,8 @@ https://book.hacktricks.xyz/pentesting/pentesting-web/tomcat#rce
 ```
 ffuf -X POST -request saved.txt -w /usr/share/wordlists/seclists/Fuzzing/SQLi/quick-SQLi.txt:PARAM1 -w /usr/share/wordlists/seclists/Fuzzing/SQLi/quick-SQLi.txt:PARAM2 -t 200 -c -mode pitchfork -mc all -request-proto http
 ```
+### Try to look carefully
+* `searchsploit` is not everything. Especially for new exploits or CMS. Try https://www.exploit-db.com/
 
 ### Try not to look over
 * Even 403 can give you exploitable service version sometimes
