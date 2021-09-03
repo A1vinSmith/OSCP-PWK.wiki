@@ -1,4 +1,4 @@
-# Check `curl`, `python`, `ssh`, `netcat`
+# Check `curl`, `python`, `ssh`, `netcat` for linux
 ### If nothing there
 https://unix.stackexchange.com/questions/83926/how-to-download-a-file-using-just-bash-and-nothing-else-no-curl-wget-perl-et
 
