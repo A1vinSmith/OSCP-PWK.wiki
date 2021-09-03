@@ -73,6 +73,7 @@ https://crontab.guru/
 ```
 netstat -tunlp
 netstat -tunleep4 | grep "127.0.0.1"
+ss -tupln
 ```
 ### Port forwarding
 Find a folder includes something like `.bashrc` or `.cache` to put the `id_rsa.pub` into the `.ssh/authorized_keys`
