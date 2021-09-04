@@ -54,8 +54,10 @@ touch /var/www/html/--checkpoint=1
 
 # Run as another user
 * `sudo -u user command` or `sudo -l`
+* `su -` instead of without the dash
 * https://www.cyberciti.biz/open-source/command-line-hacks/linux-run-command-as-different-user/
 * https://www.oreilly.com/library/view/linux-security-cookbook/0596003919/ch05s03.html
+* https://unix.stackexchange.com/questions/7013/why-do-we-use-su-and-not-just-su
 
 # Cron is your friend 
 `cat /etc/crontab` `crontabs` `crontab -e` `crontab -l`
