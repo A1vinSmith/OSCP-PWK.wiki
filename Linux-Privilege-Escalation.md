@@ -10,7 +10,7 @@ checking users, architecture and services.
 ```
 history
 cat ~/.bash_history
-cat .viminfo
+cat .viminfo # https://youtu.be/kbw4_4jUP_U?t=1915
 ```
 
 # Interesting locations
