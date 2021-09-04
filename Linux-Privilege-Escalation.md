@@ -43,6 +43,7 @@ or specific a user
 ```
 grep 'marcus' /etc -R 2>/dev/null
 ```
+or `groups`
 
 # Exploit tar wildcards
 https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/
