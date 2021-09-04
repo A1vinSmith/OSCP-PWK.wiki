@@ -9,7 +9,8 @@ https://tryhackme.com/room/linuxprivescarena
 checking users, architecture and services.
 ```
 history
-cat ~/.bash_history 
+cat ~/.bash_history
+cat .viminfo
 ```
 
 # Interesting locations
