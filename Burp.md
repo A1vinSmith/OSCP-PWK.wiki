@@ -1,3 +1,4 @@
+# Proxy
 ### Proxy redirect
 `127.0.0.1:8081 -> 10.10.10.10:1234`
 
@@ -11,3 +12,7 @@ https://blog.ropnop.com/proxying-cli-tools/#example-3---proxying-python-requests
 sess = requests.session()
 sess.proxies.update( { 'http':'http://127.0.0.1:8080' } )
 ```
+
+# Usage
+### Get -> Post
+Change request method by right clicking from repeater
