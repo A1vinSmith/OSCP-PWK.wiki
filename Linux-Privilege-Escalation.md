@@ -102,6 +102,7 @@ gdbus call --system --dest com.ubuntu.USBCreator --object-path /com/ubuntu/USBCr
 * `./linpeas.sh | tee linlog.txt` 
 * [pspy](https://github.com/DominicBreuker/pspy)
 * `ps -ef | grep root`
+* If Python2 exist https://github.com/sleventyeleven/linuxprivchecker
 
 # Dirty Trick
 ```
