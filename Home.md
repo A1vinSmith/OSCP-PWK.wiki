@@ -12,3 +12,7 @@ https://shishirsubedi.com.np/categories/#thm
 
 ### For HTB writeups
 https://0xdf.gitlab.io/
+
+### Holy war
+Sep 2021
+gobuster > feroxbuster > ffuf
