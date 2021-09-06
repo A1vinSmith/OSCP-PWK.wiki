@@ -108,3 +108,9 @@ netstat -tunleep4 | grep -v "127.0.0" | awk '{print $6}' | grep LISTEN | wc -l
 ### Get ping
 `sudo tcpdump -i tun0 icmp`
 https://www.ibm.com/support/pages/using-tcpdump-verify-icmp-polling
+
+### Disk
+```
+df -lh
+mount
+```
