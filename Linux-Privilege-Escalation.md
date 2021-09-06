@@ -17,6 +17,7 @@ cat .viminfo # https://youtu.be/kbw4_4jUP_U?t=1915
 ```
 /opt
 /dev/shm
+/var/www/html # looking for sql credentials
 ls -alh /home/user -> .sth_customized
 ```
 
