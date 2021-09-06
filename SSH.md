@@ -1,3 +1,6 @@
+### Bypass strict
+`ssh mindy@10.10.10.51 -t bash`
+
 ### SCP
 ```
 scp LinEnum.sh user@$ip:/tmp
