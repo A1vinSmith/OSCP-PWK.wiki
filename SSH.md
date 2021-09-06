@@ -19,5 +19,5 @@ https://www.youtube.com/watch?v=Yp4oxoQIBAM&t=1469s
 git clone git@github.com:jpillora/chisel.git
 go build -ldflags="-s -w"
 upx brute chisel
-du -hs chisel
+du -hs chisel # See the size
 ```
