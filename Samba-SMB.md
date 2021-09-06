@@ -83,3 +83,11 @@ except Exceptions as e:
 finally:
 	io.quit()
 ```
+
+# Check founding
+### vhd Virtual Hard Drive
+##### List or Mount
+```
+7z l *.vhd 
+guestmount
+```
