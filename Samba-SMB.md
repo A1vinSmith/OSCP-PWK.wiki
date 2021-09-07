@@ -17,6 +17,7 @@ smb: \> mget *
 ### Get Sharenames (`-U` is optional)
 * ```smbclient -L 10.10.1.X -U=svc-admin%'password'```
 * `smbmap -H active.htb`
+* `crackmapexec smb <IP> --shares`
 
 ***
 
