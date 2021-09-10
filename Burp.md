@@ -16,5 +16,5 @@ sess.proxies.update( { 'http':'http://127.0.0.1:8080' } )
 # Usage
 ### Get -> Post
 Change request method by right clicking from repeater
-### URL encoding
-Ctrl + u
+### URL encode/decode
+`Ctrl + u`
