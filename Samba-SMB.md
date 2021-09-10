@@ -42,7 +42,7 @@ smbmap -R Replication -H active.htb -A Groups.xml -q --depth 10
 ***
 
 ### Brute force via CrackmapexecPermalink
-`crackmapexec smb <IP> -d <DOMAIN> -u user/file -p rockyou.txt`
+`crackmapexec smb/ssh <IP> -d <DOMAIN> -u user/file -p rockyou.txt`
 
 https://github.com/byt3bl33d3r/CrackMapExec/wiki/Using-Credentials,-NULL-Sessions,-PtH-Attacks
 
