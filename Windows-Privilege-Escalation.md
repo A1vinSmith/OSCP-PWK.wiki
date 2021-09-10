@@ -7,6 +7,8 @@ https://infosecwriteups.com/privilege-escalation-in-windows-380bee3a2842
 
 https://payatu.com/blog/suraj/Windows-Privilege-Escalation-Guide
 
+https://book.hacktricks.xyz/windows/windows-local-privilege-escalation
+
 # USOSVC
 https://0xdf.gitlab.io/2020/02/01/htb-re.html#path-1-abuse-usosvc
 
