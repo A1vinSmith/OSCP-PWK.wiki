@@ -6,13 +6,14 @@
 
 ### ReverseShell, Alternative to swissPayload everything
 * https://highon.coffee/blog/reverse-shell-cheat-sheet/
+* https://www.revshells.com/
 
-### For THM writeups
-https://shishirsubedi.com.np/categories/#thm
-
-### For HTB writeups
+### HTB writeups
 https://0xdf.gitlab.io/
+
+### THM writeups
+https://shishirsubedi.com.np/categories/#thm
 
 ### Holy war
 Sep 2021
-gobuster > feroxbuster > ffuf
+gobuster > feroxbuster > ffuf But sometimes ffuf is better. In summarize, have to use them both.
