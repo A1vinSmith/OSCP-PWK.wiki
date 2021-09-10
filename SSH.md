@@ -13,6 +13,9 @@ scp file.txt remote_username@10.10.0.2:/remote/directory
 ### DenyUsers
 Try `su denyUser` instead
 
+### Step back to ssl interactive from shell
+`~C`
+
 ### Chisel and upx
 https://www.youtube.com/watch?v=Yp4oxoQIBAM&t=1469s
 ```
