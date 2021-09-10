@@ -53,3 +53,6 @@ ffuf -w list.txt:FUZZ -u http://horizontall.htb -H 'Host: FUZZ.horizontall.htb'
 ```
 ##### try DNS mode when above two not working for 10-15mins
 `gobuster dns -d horizontall.htb -w list.txt`
+
+### When face a wall
+It might lock the host to 127.0.0.1 Do pivoting to try again
