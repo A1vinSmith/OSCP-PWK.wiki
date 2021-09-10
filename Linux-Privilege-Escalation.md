@@ -1,4 +1,4 @@
-# Awesome lab and cheat-sheet
+# Awesome lab and cheatsheets
 https://book.hacktricks.xyz/linux-unix/privilege-escalation
 
 https://tryhackme.com/room/linuxprivesc
