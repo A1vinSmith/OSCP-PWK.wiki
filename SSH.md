@@ -16,6 +16,12 @@ Try `su denyUser` instead
 ### Step back to ssl interactive from shell
 `~C`
 
+then do a forwarding port
+```
+ssh> -L 8443:127.0.0.1:8443
+Forwarding port.
+```
+
 ### Chisel and upx
 https://www.youtube.com/watch?v=Yp4oxoQIBAM&t=1469s
 ```
