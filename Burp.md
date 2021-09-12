@@ -18,3 +18,5 @@ sess.proxies.update( { 'http':'http://127.0.0.1:8080' } )
 Change request method by right clicking from repeater
 ### URL encode/decode
 `Ctrl + u`
+### Prevent 302/1 redirect to Previse
+https://youtu.be/JRPWFSzFaG0?t=692
