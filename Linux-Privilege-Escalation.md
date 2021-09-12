@@ -68,7 +68,11 @@ or `ps -aux` `ps aux` for running process
 
 ### Watch out things like VNC 
 ```
+ps aux
 Xvnc :1 -desktop X -httpd /usr/local/share/tightvnc/classes -auth /root/.Xauthority -geometry 1280x800 -depth 24 -rfbwait 12
+# Grab more info for a specific one
+ps auxww | grep vnc
+... 000 -rfbauth /root/.vnc/passwd -rfbport 5901 -localhost -nolisten tcp :1
 ```
 
 ### Symlink indirect exploit
