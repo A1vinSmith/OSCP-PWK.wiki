@@ -66,7 +66,7 @@ touch /var/www/html/--checkpoint=1
 `cat /etc/crontab` `crontabs` `crontab -e` `crontab -l`
 or `ps -aux` `ps aux` for running process
 
-watch out for things like VNC 
+### Watch out things like VNC 
 ```
 Xvnc :1 -desktop X -httpd /usr/local/share/tightvnc/classes -auth /root/.Xauthority -geometry 1280x800 -depth 24 -rfbwait 12
 ```
