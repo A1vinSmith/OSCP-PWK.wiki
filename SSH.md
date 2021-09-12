@@ -3,7 +3,9 @@
 
 ### SCP
 ```
-scp LinEnum.sh user@$ip:/tmp
+# Send .sh
+scp LinEnum.sh user@$ip:/tmp  
+# Get file
 scp file.txt remote_username@10.10.0.2:/remote/directory
 ```
 
