@@ -21,3 +21,8 @@ gobuster > feroxbuster > ffuf **But** sometimes ffuf is better. In summarize, ha
 ### Tools
 * HackTools https://addons.mozilla.org/en-US/firefox/addon/hacktools/
 * Foxyproxy https://addons.mozilla.org/en-US/firefox/addon/foxyproxy-standard/
+
+### Report
+* https://github.com/noraj/OSCP-Exam-Report-Template-Markdown
+* https://github.com/pwndoc/pwndoc
+* https://github.com/GhostManager/Ghostwriter
