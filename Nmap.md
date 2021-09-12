@@ -1,7 +1,7 @@
 # Bootstrap
-```
+`
 nmap -oA as --stylesheet https://raw.githubusercontent.com/honze-net/nmap-bootstrap-xsl/master/nmap-bootstrap.xsl host
-```
+`
 
 # Cheat Sheet
 * https://stationx-public-download.s3.us-west-2.amazonaws.com/nmap_cheet_sheet_v7.pdf
