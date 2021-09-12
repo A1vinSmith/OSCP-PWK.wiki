@@ -64,7 +64,12 @@ touch /var/www/html/--checkpoint=1
 
 # Cron is your friend 
 `cat /etc/crontab` `crontabs` `crontab -e` `crontab -l`
-or `ps -aux` for running process
+or `ps -aux` `ps aux` for running process
+
+watch out for things like VNC 
+```
+Xvnc :1 -desktop X -httpd /usr/local/share/tightvnc/classes -auth /root/.Xauthority -geometry 1280x800 -depth 24 -rfbwait 12
+```
 
 ### Symlink indirect exploit
 `ln -s /home/user/.ssh /writable/path/under/cron`
