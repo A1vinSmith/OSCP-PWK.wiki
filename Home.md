@@ -16,7 +16,10 @@ https://shishirsubedi.com.np/categories/#thm
 
 ### Holy war
 Sep 2021
-gobuster > feroxbuster > ffuf **But** sometimes ffuf is better. In summarize, have to use them both.
+gobuster > feroxbuster > ffuf 
+feroxbuster can do wildcard auto-filtering
+
+Sometimes ffuf is better. In summarize, need to use them all.
 
 ### Tools
 * HackTools https://addons.mozilla.org/en-US/firefox/addon/hacktools/
