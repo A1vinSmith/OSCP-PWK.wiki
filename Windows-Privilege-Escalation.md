@@ -20,6 +20,8 @@ icacls root.txt /grant alfred:F
 ```
 
 # Links
+https://www.fuzzysecurity.com/tutorials/16.html
+
 https://infosecwriteups.com/privilege-escalation-in-windows-380bee3a2842
 
 https://payatu.com/blog/suraj/Windows-Privilege-Escalation-Guide
