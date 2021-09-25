@@ -84,6 +84,9 @@ https://crontab-generator.org/
 
 https://crontab.guru/
 
+# www-data with ssh
+https://0xdf.gitlab.io/2020/06/23/htb-popcorn.html#priv-www-data--root
+
 # Before the Tools
 ### Check running process
 ```
