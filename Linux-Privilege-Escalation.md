@@ -12,6 +12,7 @@ history
 cat ~/.bash_history
 cat .viminfo # https://youtu.be/kbw4_4jUP_U?t=1915
 which gcc # https://github.com/mzet-/linux-exploit-suggester
+find . -type f -ls # under /home/user dir, finding all files
 ```
 
 # Interesting locations
