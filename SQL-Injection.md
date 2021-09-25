@@ -1,5 +1,9 @@
+### First stage
+https://www.youtube.com/watch?v=YHHWvXBfwQ8
+
 ### General cheatsheet
-1. https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/
+1. https://github.com/danielmiessler/SecLists/blob/master/Fuzzing/SQLi/Generic-SQLi.txt
+2. https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/
 
 ### Payload Lists:
 1. https://github.com/payloadbox/sql-injection-payload-list 
