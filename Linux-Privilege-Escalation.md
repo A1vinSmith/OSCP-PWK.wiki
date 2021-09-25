@@ -11,6 +11,7 @@ checking users, architecture and services.
 history
 cat ~/.bash_history
 cat .viminfo # https://youtu.be/kbw4_4jUP_U?t=1915
+which gcc # https://github.com/mzet-/linux-exploit-suggester
 ```
 
 # Interesting locations
@@ -130,7 +131,6 @@ locate password | more
 * https://sushant747.gitbooks.io/total-oscp-guide/privilege_escalation_-_linux.html
 * https://payatu.com/guide-linux-privilege-escalation
 * https://null-byte.wonderhowto.com/how-to/find-exploit-suid-binaries-with-suid3num-0215789/
-* https://github.com/mzet-/linux-exploit-suggester
 
 # Beyond OSCP which i believe
 https://www.hackingarticles.in/linux-for-pentester-apt-privilege-escalation/
