@@ -27,6 +27,7 @@ ls -alh /home/user -> .sth_customized
 ### Search for SUID files and exploit
 * Search `find / -perm /4000 2>/dev/null` or  `find / -perm -u=s -type f 2>/dev/null`
 * _**SUID3NUM! RUN IT BEFORE linpeas**_ https://github.com/Anon-Exploiter/SUID3NUM
+* Either gtfobins works or use `strings`
 * Find all U&G `find / -type f -a \( -perm -u+s -o -perm -g+s \) -exec ls -l {} \; 2> /dev/null`
 * Find files owned by root `find / -user root 2>/dev/null`
 * Exploit `ls -l /bin/bash` `/bin/bash -p`
