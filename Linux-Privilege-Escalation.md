@@ -41,8 +41,10 @@ user@debian:~$ PATH=.:$PATH /usr/local/bin/suid-env
 ```
 ### Capability
 ```
+getcap *
 getcap -r / 2>/dev/null
 ls -al /usr/bin/ | grep -i suid-binary
+man capabilities
 ```
 or specific a user
 ```
