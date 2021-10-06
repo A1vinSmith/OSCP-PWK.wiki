@@ -11,7 +11,6 @@ smb: \> prompt OFF
 smb: \> mget *
 ```
 
-
 ***
 
 ### Get Sharenames (`-U` is optional)
@@ -84,6 +83,15 @@ except Exceptions as e:
 finally:
 	io.quit()
 ```
+# Mount
+### SMB
+HackTheBox/Windows/Bastion/README.md
+
+```
+sudo mount -t cifs //10.129.1.39/shares /mnt/csharename
+```
+### NFS
+HackTheBox/Windows/Remote/README.md
 
 # Check founding
 ### vhd Virtual Hard Drive
