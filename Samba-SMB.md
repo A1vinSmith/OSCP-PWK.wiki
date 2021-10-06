@@ -86,7 +86,6 @@ finally:
 # Mount
 ### SMB
 HackTheBox/Windows/Bastion/README.md
-
 ```
 sudo mount -t cifs //10.129.1.39/shares /mnt/csharename
 ```
