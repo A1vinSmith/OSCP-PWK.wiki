@@ -85,10 +85,15 @@ finally:
 ```
 # Mount
 ### SMB
-HackTheBox/Windows/Bastion/README.md
+##### HackTheBox/Windows/Bastion/README.md
 ```
 sudo mount -t cifs //10.129.1.39/shares /mnt/csharename
 ```
+##### Save a tree from mount
+`find . -ls | tee ~/home/alvin/tree.txt`
+
+***
+
 ### NFS
 HackTheBox/Windows/Remote/README.md
 
