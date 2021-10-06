@@ -1,6 +1,6 @@
 ### Some equivalent command pairs
 ##### smbclient
-* `smbclient \\\\active.htb\\Replication`
+* `smbclient -N -L \\\\10.10.10.103` or with sharename `smbclient \\\\active.htb\\Replication`
 * `smbclient //10.10.210.209/milesdyson -U=milesdyson%')s{A&2Z=F^n_E.B`'`
 ***
 ##### smbget
