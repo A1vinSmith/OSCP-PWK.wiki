@@ -110,3 +110,6 @@ HackTheBox/Windows/Remote/README.md
 7z l *.vhd 
 guestmount
 ```
+
+### CheatSheet
+https://www.willhackforsushi.com/sec504/SMB-Access-from-Linux.pdf
