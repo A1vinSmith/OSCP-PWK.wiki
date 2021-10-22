@@ -15,6 +15,11 @@ which gcc # https://github.com/mzet-/linux-exploit-suggester
 find . -type f -ls # under /home/user dir, finding all files
 ```
 
+# Git
+```
+find / -type d -name '.git' 2>/dev/null
+```
+
 # Interesting locations
 ```
 /opt
