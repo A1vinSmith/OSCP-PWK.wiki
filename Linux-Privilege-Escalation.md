@@ -61,7 +61,9 @@ or specific a user
 grep 'marcus' /etc -R 2>/dev/null
 ```
 ### Groups
-`groups` and then `pspy`
+1. `groups`
+2. `find / -group staff 2>/dev/null`
+3. `pspy`
 
 Debian: https://wiki.debian.org/SystemGroups
 
