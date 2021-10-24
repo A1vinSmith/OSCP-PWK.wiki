@@ -20,7 +20,7 @@ find . -type f -ls  # under /home/user dir, finding all files
 find / -type d -name '.git' 2>/dev/null
 ```
 
-# NSF no_root_squash
+# NSF (no_root_squash)
 ```
 cat /etc/exports
 ```
