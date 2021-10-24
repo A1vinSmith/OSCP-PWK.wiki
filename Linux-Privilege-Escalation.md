@@ -63,7 +63,9 @@ grep 'marcus' /etc -R 2>/dev/null
 ### Groups
 `groups` 
 
-https://wiki.debian.org/SystemGroups
+Debian: https://wiki.debian.org/SystemGroups
+
+Ubuntu: https://www.phy.ntnu.edu.tw/demolab/html.php?html=doc/base-passwd/users-and-groups
 
 # Exploit tar wildcards
 https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/
