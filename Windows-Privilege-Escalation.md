@@ -27,6 +27,7 @@ TY\SYSTEM:(I)(F)
 
 Successfully processed 1 files; Failed processing 0 files
 ```
+Looking at the permissions of job.bat using icacls reveals that the group BUILTIN\Users has full control (F) over the file. The BUILTIN\Users group represents all local users, which includes Daniel as well. We might be able to get a shell by transferring netcat to the system and modifying the script to execute a reverse shell.
 
 ### Chmod +r roo.txt
 ```
