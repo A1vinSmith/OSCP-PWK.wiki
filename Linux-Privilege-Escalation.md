@@ -125,6 +125,7 @@ https://0xdf.gitlab.io/2020/06/23/htb-popcorn.html#priv-www-data--root
 ```
 netstat -tunlp
 netstat -tunleep4 | grep "127.0.0.1"
+netstat -tulpn | grep LISTEN
 ss -tupln
 ```
 ### Port forwarding
@@ -135,7 +136,7 @@ ssh strapi@horizontall.htb -i .ssh/id_rsa -L 8080:127.0.0.1:8443
 
 Then you can open 8080 on your kali to see what happening on target's 8443. Interesting thing: Try HTTPS when you see 443. `https://localhost:8080`
 
-# Lateral Movement
+### Lateral Movement
 `find . | grep conf`
 
 # USBCreator
