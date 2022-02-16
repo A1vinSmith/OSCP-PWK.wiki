@@ -22,7 +22,7 @@ chmod 600 authorized_keys
 
 ssh patrick@10.129.136.15 -L 8080:127.0.0.1:8086 -i id_rsa
 
-# open your browser http://localhost:8080/
+# open your browser http://localhost:8080/ OR nmap -A -p8080 -v 127.0.0.1 
 ```
 
 ### Config
