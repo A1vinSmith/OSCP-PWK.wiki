@@ -1,12 +1,27 @@
-### Bypass strict
+### Bypass strict no bash
 `ssh mindy@10.10.10.51 -t bash`
 
-### SCP
+### SCP File transfer
 ```
 # Send .sh
 scp LinEnum.sh user@$ip:/tmp  
 # Get file
 scp file.txt remote_username@10.10.0.2:/remote/directory
+```
+
+### Generate SSH shell and use port forward
+```
+ssh-keygen -t rsa
+
+cat id_rsa.pub > authorized_keys
+
+chmod 600 authorized_keys
+
+# copy and create the private key to id_rsa
+
+ssh patrick@10.129.136.15 -L 8080:127.0.0.1:8086 -i id_rsa
+
+# open your browser http://localhost:8080/
 ```
 
 ### Config
