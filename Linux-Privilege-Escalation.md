@@ -95,13 +95,15 @@ cp /bin/bash /bin/alvins
 chmod u+s /bin/alvins
 ```
 
-### Watch out things like VNC 
+### PS to watch out things like VNC and others
 ```
 ps aux
 Xvnc :1 -desktop X -httpd /usr/local/share/tightvnc/classes -auth /root/.Xauthority -geometry 1280x800 -depth 24 -rfbwait 12
 # Grab more info for a specific one
 ps auxww | grep vnc
 ... 000 -rfbauth /root/.vnc/passwd -rfbport 5901 -localhost -nolisten tcp :1
+
+ps -ax | grep <port> # Get ports from Jetstar
 ```
 
 ### Symlink indirect exploit
