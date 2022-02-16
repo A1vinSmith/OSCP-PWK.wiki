@@ -1,3 +1,9 @@
+# Rustscan
+```
+docker run -it --rm --name rustscan rustscan/rustscan:1.10.0 <rustscan arguments here> <ip address to scan>
+```
+https://github.com/RustScan/RustScan/wiki/Installation-Guide
+
 # Bootstrap
 `
 nmap -oA as --stylesheet https://raw.githubusercontent.com/honze-net/nmap-bootstrap-xsl/master/nmap-bootstrap.xsl host
