@@ -126,6 +126,7 @@ https://0xdf.gitlab.io/2020/06/23/htb-popcorn.html#priv-www-data--root
 netstat -tunlp
 netstat -tunleep4 | grep "127.0.0.1"
 netstat -tulpn | grep LISTEN
+netstat -ano # will also give Active UNIX domain sockets
 ss -tupln
 ```
 ### Port forwarding
