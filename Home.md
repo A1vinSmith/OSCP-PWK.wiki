@@ -14,12 +14,22 @@ https://0xdf.gitlab.io/
 ### THM writeups
 https://shishirsubedi.com.np/categories/#thm
 
-### Holy war
+### Holy war on Fuzzing tools
 Sep 2021
 gobuster > feroxbuster > ffuf 
 feroxbuster can do wildcard auto-filtering
 
 Sometimes ffuf is better. In summarize, need to use them all.
+
+update at Aug 2022.
+* feroxbuster for content or dir finding https://epi052.github.io/feroxbuster-docs/docs/examples/core-features/
+* ffuf for vhost or subdoamin looking and general fuzzing
+* gobuster for verbose fuzz bad requests.
+e.g
+```
+gobuster fuzz -u http://ip:portFUZZ -w /usr/swagger.txt -t 50 -v > go2.txt
+cat go2.txt | grep --invert-match "Lenght=XX"
+```
 
 ### Tools
 * HackTools https://addons.mozilla.org/en-US/firefox/addon/hacktools/
