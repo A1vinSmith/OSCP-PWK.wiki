@@ -12,3 +12,8 @@ https://github.com/A1vinSmith/OSCP-PWK/search?q=axfr
 
 ### Subbrute after found the nameserver
 https://github.com/A1vinSmith/subbrute?organization=A1vinSmith&organization=A1vinSmith
+
+### Always do another zone transfer after found something interesting above
+```
+nslookup -type=any -query=AXFR XX.inlanefreight.NEW ns.somenameserverbeenfound.above
+```
