@@ -6,3 +6,9 @@ dig @10.129.1.243 BLACKFIELD.LOCAL
 dig any @10.129.1.243 BLACKFIELD.LOCAL # Sometimes have to guess the domain
 dig axfr @10.129.1.243 BLACKFIELD.LOCAL # Zone transfer would list all the known subdomains
 ```
+
+### NSlookup
+https://github.com/A1vinSmith/OSCP-PWK/search?q=axfr
+
+### Subbrute after found the nameserver
+https://github.com/A1vinSmith/subbrute?organization=A1vinSmith&organization=A1vinSmith
