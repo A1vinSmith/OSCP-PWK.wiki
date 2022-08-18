@@ -85,7 +85,7 @@ touch /var/www/html/--checkpoint=1
 * https://unix.stackexchange.com/questions/7013/why-do-we-use-su-and-not-just-su
 
 # Cron is your friend 
-`cat /etc/crontab` `crontabs` `crontab -l` `crontab -e` 
+`cat /etc/crontab` `crontabs` `crontab -l` `crontab -e` and more https://book.hacktricks.xyz/linux-hardening/privilege-escalation#scheduled-cron-jobs
 or `ps -aux` `ps aux` for running process
 
 ```bash
