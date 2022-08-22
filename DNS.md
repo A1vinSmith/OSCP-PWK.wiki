@@ -1,4 +1,5 @@
-https://youtu.be/SRmvRGUuuno?t=196
+* https://youtu.be/SRmvRGUuuno?t=196
+* https://book.hacktricks.xyz/network-services-pentesting/pentesting-dns
 
 ### Dig
 ```bash
