@@ -8,7 +8,7 @@
 ````
 
 # Privilege Escalation Abusing Tokens
-### SeBackupPrivilege that HTB Academy missed 
+### SeBackupPrivilege(SeRestorePrivilege) that HTB Academy missed 
 * https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation/privilege-escalation-abusing-tokens#sebackupprivilege-3.1.4
 * https://medium.com/r3d-buck3t/windows-privesc-with-sebackupprivilege-65d2cd1eb960
 * https://www.hackingarticles.in/windows-privilege-escalation-sebackupprivilege/
