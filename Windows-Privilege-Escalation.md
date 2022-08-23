@@ -1,3 +1,4 @@
+# Quick win maybe responder too
 `whoami /priv`
 
 `tasklist /svc`
