@@ -1,4 +1,4 @@
-### Linux equivalents e.g. `dir /a`
+### Linux equivalents e.g. `dir -force`
 https://www.lemoda.net/windows/windows2unix/windows2unix.html
 
 ### Check for system version
