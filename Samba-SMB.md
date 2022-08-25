@@ -112,6 +112,14 @@ HackTheBox/Windows/Remote/README.md
 7z l *.vhd 
 guestmount
 ```
+### Viewing permissions of a SMB Share with SMBCACLS
+https://github.com/A1vinSmith/OSCP-PWK/tree/master/HackTheBox/Windows/Sizzle
+```bash
+smbcacls -N '//10.129.230.198/Department Shares' Users
 
+for i in $(ls); do echo $i; smbcacls -N '//10.129.230.198/Department Shares' $i; done
+
+smbcacls -N '//10.129.230.198/Department Shares' Users/Public
+```
 ### CheatSheet
 https://www.willhackforsushi.com/sec504/SMB-Access-from-Linux.pdf
