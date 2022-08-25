@@ -15,10 +15,10 @@ https://0xdf.gitlab.io/
 https://shishirsubedi.com.np/categories/#thm
 
 ### Holy war on Fuzzing tools
-feroxbuster can do wildcard auto-filtering.
-gobuster only returns on 200,204,301,302,307,403 by default.
-Sometimes ffuf is better. 
-In summarize, need to use them all.
+* feroxbuster can do wildcard auto-filtering.
+* gobuster only returns on 200,204,301,302,307,403 by default.
+* Sometimes ffuf is better. 
+* In summarize, need to use them all.
 
 update at Aug 2022.
 * feroxbuster for content or dir finding https://epi052.github.io/feroxbuster-docs/docs/examples/core-features/
