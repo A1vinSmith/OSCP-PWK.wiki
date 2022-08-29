@@ -14,6 +14,9 @@
 * https://www.hackingarticles.in/windows-privilege-escalation-sebackupprivilege/
 * https://juggernaut-sec.com/sebackupprivilege/
 
+### AD Recycle Bin Group that HTB Academy missed too
+https://book.hacktricks.xyz/windows-hardening/active-directory-methodology/privileged-accounts-and-token-privileges#ad-recycle-bin
+
 # Su administrator with password
 It's bizarre. `su - root pw:Welcome1!` in linux. But have to do another shell for windows
 ```
