@@ -1,3 +1,6 @@
+# Fix PATH variable
+`set PATH=%SystemRoot%\system32;%SystemRoot%;`
+
 # Quick win maybe responder too
 `whoami /priv`
 
