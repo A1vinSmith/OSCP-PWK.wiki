@@ -23,6 +23,11 @@ https://github.com/A1vinSmith/OSCP-PWK/tree/master/PgPractice/Windows/Access#esc
 ### AD Recycle Bin Group
 https://book.hacktricks.xyz/windows-hardening/active-directory-methodology/privileged-accounts-and-token-privileges#ad-recycle-bin
 
+# Manually credentials hunting
+`reg query HKLM /f pass /t REG_SZ /s`
+
+https://github.com/A1vinSmith/OSCP-PWK/tree/master/PgPractice/Windows/Meathead
+
 # Su administrator with password
 It's bizarre. `su - root pw:Welcome1!` in linux. But have to do another shell for windows
 ```
