@@ -40,6 +40,7 @@ Alternative option: use this PS script. https://github.com/A1vinSmith/RunasCs/bl
 # Look into Program Files for interesting
 * Program Files
 * Program Files (x86)
+* C:\ <- root level
 
 # icacls on interestings
 ### `icacls job.bat`
