@@ -11,11 +11,15 @@
 ````
 
 # Privilege Escalation Abusing Tokens that HTB Academy missed 
-### SeBackupPrivilege(SeRestorePrivilege)
+### SeBackupPrivilege
 * https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation/privilege-escalation-abusing-tokens#sebackupprivilege-3.1.4
 * https://medium.com/r3d-buck3t/windows-privesc-with-sebackupprivilege-65d2cd1eb960
 * https://www.hackingarticles.in/windows-privilege-escalation-sebackupprivilege/
 * https://juggernaut-sec.com/sebackupprivilege/
+
+### SeRestorePrivilege
+* https://juggernaut-sec.com/proving-grounds-heist/
+* https://github.com/A1vinSmith/OSCP-PWK/tree/master/PgPractice/Windows/Heist
 
 ### SeManageVolumePrivilege
 https://github.com/A1vinSmith/OSCP-PWK/tree/master/PgPractice/Windows/Access#escalation
