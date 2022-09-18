@@ -20,6 +20,14 @@ smb: \> mget *
 * `smbmap -H active.htb` or `smbmap -H ip -u ''` or null `smbmap -H ip -u null -p ''`
 * `crackmapexec smb <IP> --shares`
 
+### Enumerate valid domain users (mainly for AD)
+```bash
+python3 /usr/share/doc/python3-impacket/examples/lookupsid.py anonymous@10.10.171.0 | tee usernames
+cat usernames | grep SidTypeUser  |gawk -F '\' '{ print $2 }' |gawk -F ' ' '{ print $1 }' |tee usernames
+```
+
+https://sidchn.github.io/posts/thm-vullnet-roasted/
+
 ***
 
 ### List share contents
