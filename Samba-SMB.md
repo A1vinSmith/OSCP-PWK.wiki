@@ -9,9 +9,11 @@ smb: \> recurse ON
 smb: \> prompt OFF
 smb: \> mget *
 ```
-***
+
 ##### smbget
 * `smbget -R smb://10.10.210.209/milesdyson/notes/important.txt -U=milesdyson%)s{A&2Z=F^n_E.B`
+
+***
 
 ### Get Sharenames (`-U` is optional)
 * ```smbclient -L 10.10.1.X -U=svc-admin%'password'```
