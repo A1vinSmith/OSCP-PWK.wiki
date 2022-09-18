@@ -26,9 +26,14 @@ smb: \> mget *
 ```bash
 python3 /usr/share/doc/python3-impacket/examples/lookupsid.py anonymous@10.10.171.0 | tee usernames
 cat usernames | grep SidTypeUser  |gawk -F '\' '{ print $2 }' |gawk -F ' ' '{ print $1 }' |tee usernames
+
+or 
+
+crackmapexec smb 10.10.222.122 -u 'guest' -p '' --rid-brute
 ```
 
-https://sidchn.github.io/posts/thm-vullnet-roasted/
+* https://sidchn.github.io/posts/thm-vullnet-roasted/
+* https://infosecwriteups.com/thm-writeup-vulnnet-roasted-8f4e18314ca7
 
 ***
 
