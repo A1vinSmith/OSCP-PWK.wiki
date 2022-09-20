@@ -7,6 +7,7 @@
 scp LinEnum.sh user@$ip:/tmp  
 # Get file
 scp file.txt remote_username@10.10.0.2:/remote/directory
+scp file <remote_username>@<IPorHost>:<PathToFile>   <LocalFileLocation>
 ```
 
 ### Generate SSH shell and use port forward
