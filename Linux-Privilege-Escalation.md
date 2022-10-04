@@ -152,6 +152,7 @@ gdbus call --system --dest com.ubuntu.USBCreator --object-path /com/ubuntu/USBCr
 
 # Tools with the log
 * `./linpeas.sh | tee linlog.txt` 
+* `sed -n -e 1,500p winpeas_fast`       -> Read result separately to fit the terminal
 * [pspy](https://github.com/DominicBreuker/pspy) Always try to login via ssh again after setup
 * `ps -ef | grep root`
 * If Python2 exist https://github.com/sleventyeleven/linuxprivchecker
