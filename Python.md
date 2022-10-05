@@ -36,6 +36,18 @@ export TERM=xterm // give us access to term commands such as clear.
 
 ps: Note that if the shell dies, any input in your own terminal will not be visible (as a result of having disabled terminal echo). To fix this, type reset and press enter.
 
+5. OPTIONAL, adjust tty size
+```bash
+❯ tput cols
+124
+                                                                                                                            
+❯ tput lines
+56
+
+stty rows 56 columns 124
+```
+
+
 # Handle Hex
 ```
 0x2f6574632f686f73746e616d65
