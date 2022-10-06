@@ -23,6 +23,10 @@ https://www.youtube.com/watch?v=YHHWvXBfwQ8
 6. https://tryhackme.com/room/uopeasy 
 7. https://tryhackme.com/room/jurassicpark 
 
+### Oracle cheatsheet
+1. https://cheatography.com/dormidera/cheat-sheets/oracle-sql-injection/
+2. http://www.securityidiots.com/Web-Pentest/SQL-Injection/Union-based-Oracle-Injection.html
+
 ### MySQL cheetsheet
 1. https://gist.github.com/bradtraversy/c831baaad44343cc945e76c2e30927b3
 2. https://gist.github.com/hofmannsven/9164408
