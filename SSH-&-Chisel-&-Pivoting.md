@@ -49,3 +49,5 @@ go build -ldflags="-s -w"
 upx brute chisel
 du -hs chisel # See the size
 ```
+
+https://0xdf.gitlab.io/2019/01/28/pwk-notes-tunneling-update1.html
