@@ -44,6 +44,8 @@ ls -alh /home/user # looking for .sth_customized
 * `apt list --upgradable`
 * Worth to mention, try both with/without `sudo`. Like `nmap --interactive`
 ### Missing part from the above lab. Environment variables after found an exploitable suid-binary
+It needs something like `popen` or `execv` whom open other processes. The bash script can work under `popen('div-script ...snip...')`.
+In other more common scenarios, bash scripts don't honour SUID for security reasons. Use msfvenom to generate `elf` instead.
 ```
 user@debian:~$ echo "/bin/bash" > service
 user@debian:~$ chmod +x service 
