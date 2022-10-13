@@ -20,10 +20,14 @@ find . -type f -ls  # under /home/user dir, finding all files
 find / -type d -name '.git' 2>/dev/null
 ```
 
-# NSF (no_root_squash)
-```
+# Misconfigured NFS
+### NSF (no_root_squash)
+```bash
 cat /etc/exports
+
+showmount -e $IP
 ```
+https://www.hackingarticles.in/linux-privilege-escalation-using-misconfigured-nfs/
 
 # Interesting locations
 ```
