@@ -22,11 +22,9 @@ find / -type d -name '.git' 2>/dev/null
 
 # Misconfigured NFS
 ### NSF (no_root_squash)
-```bash
-cat /etc/exports
+* `cat /etc/exports`
+* `showmount -e $IP`
 
-showmount -e $IP
-```
 https://www.hackingarticles.in/linux-privilege-escalation-using-misconfigured-nfs/
 
 # Interesting locations
