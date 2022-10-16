@@ -25,7 +25,9 @@ find / -type d -name '.git' 2>/dev/null
 * `cat /etc/exports`
 * `showmount -e $IP`
 
-https://www.hackingarticles.in/linux-privilege-escalation-using-misconfigured-nfs/
+* https://www.hackingarticles.in/linux-privilege-escalation-using-misconfigured-nfs/
+* https://steflan-security.com/linux-privilege-escalation-exploiting-nfs-shares/
+* https://resources.infosecinstitute.com/topic/exploiting-nfs-share/
 
 # Interesting locations
 ```
