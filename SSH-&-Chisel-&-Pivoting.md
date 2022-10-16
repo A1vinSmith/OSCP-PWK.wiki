@@ -54,8 +54,12 @@ https://0xdf.gitlab.io/2019/01/28/pwk-notes-tunneling-update1.html
 
 https://gist.github.com/grantpullen/5a1c79a4e4a28e3b1d66ae17c8a9eb61
 
+### Links
+* https://pswalia2u.medium.com/ssh-tunneling-port-forwarding-pivoting-socks-proxy-85fb7129912d
+* https://linuxize.com/post/how-to-setup-ssh-tunneling/
+
 ### source: https://forum.top-hat-sec.com/index.php?topic=5743.0
-### author: 	Grey-Matter
+##### author: 	Grey-Matter
 
 # Pivoting And Port Forwarding
 
