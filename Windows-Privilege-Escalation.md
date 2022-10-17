@@ -66,6 +66,10 @@ Looking at the permissions of job.bat using icacls reveals that the group BUILTI
 icacls root.txt /grant alfred:F
 ```
 
+### mimikatz
+https://github.com/A1vinSmith/OSCP-PWK/blob/master/HackTheBox/Academy/AD%20Enumeration%20%26%20Attacks/Skills%20Assessment%20Part%20II.md#alternatively-back-to-the-mimikatz-session
+
+
 # Links
 https://www.fuzzysecurity.com/tutorials/16.html
 
