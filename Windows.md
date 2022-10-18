@@ -43,6 +43,12 @@ rlwrap nc -nvlp 4242
 `net users`
 ##### get details
 `net user bob`
+
+* If you run `net user` then it gives you a list of users.
+* If you run `net user Guest` then it gives you more details about the Guest user, including which groups they belong to.
+* If you run `net localgroup` then it gives you a list of local groups.
+* If you run `net localgroup Users` then it gives you more details about the Users group, including the members.
+
 ##### add a user to Administrators group
 `net user avlin passw0rd! /add ; net localgroup administrators alvin /add`
 
