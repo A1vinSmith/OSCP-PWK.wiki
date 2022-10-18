@@ -144,3 +144,22 @@ https://github.com/A1vinSmith/OSCP-PWK/blob/5fa998f0b96e3f541e265a6640e63d540a72
 ***
 # Automated Script
 https://www.hackingarticles.in/window-privilege-escalation-automated-script/
+
+* WinPEAS
+* Seatbelt
+* SharpUp
+* JAWS – Just Another Windows (Enum) Script
+* PowerUp
+* Powerless
+
+### Metasploit:
+* Windows-Exploit-Suggester
+* Sherlock
+* WinPEAS/SharpUp/Seatbelt
+
+### PowerShell Empire:
+* WinPEAS
+* PowerUp
+* Sherlock
+* Watson
+* Privesccheck
