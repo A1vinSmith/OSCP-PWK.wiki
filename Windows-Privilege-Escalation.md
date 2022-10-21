@@ -70,14 +70,12 @@ icacls root.txt /grant alfred:F
 https://github.com/A1vinSmith/OSCP-PWK/blob/master/HackTheBox/Academy/AD%20Enumeration%20%26%20Attacks/Skills%20Assessment%20Part%20II.md#alternatively-back-to-the-mimikatz-session
 
 
-# Links
-https://www.fuzzysecurity.com/tutorials/16.html
-
-https://infosecwriteups.com/privilege-escalation-in-windows-380bee3a2842
-
-https://payatu.com/blog/suraj/Windows-Privilege-Escalation-Guide
-
-https://book.hacktricks.xyz/windows/windows-local-privilege-escalation
+# Links and cheatsheets
+* https://mysecurityjournal.blogspot.com/p/client-side-attacks.html
+* https://www.fuzzysecurity.com/tutorials/16.html
+* https://infosecwriteups.com/privilege-escalation-in-windows-380bee3a2842
+* https://payatu.com/blog/suraj/Windows-Privilege-Escalation-Guide
+* https://book.hacktricks.xyz/windows/windows-local-privilege-escalation
 
 # USOSVC
 https://0xdf.gitlab.io/2020/02/01/htb-re.html#path-1-abuse-usosvc
