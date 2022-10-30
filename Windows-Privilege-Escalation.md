@@ -74,6 +74,9 @@ https://github.com/A1vinSmith/OSCP-PWK/blob/master/HackTheBox/Academy/AD%20Enume
 * https://github.com/A1vinSmith/OSCP-PWK/tree/master/PgPractice/Windows/Craft2#upload-ncexe
 * https://github.com/A1vinSmith/OSCP-PWK/tree/master/PgPractice/Windows/Access#i-dont-know-why-but-it-seems-we-got-the-full-permissions-of-the-windows-folder
 
+### Counterpart on Linux
+https://steflan-security.com/linux-privilege-escalation-writable-passwd-file/
+
 # Links and cheatsheets
 * https://mysecurityjournal.blogspot.com/p/client-side-attacks.html
 * https://www.fuzzysecurity.com/tutorials/16.html
