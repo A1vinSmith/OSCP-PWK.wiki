@@ -18,19 +18,28 @@ https://shishirsubedi.com.np/categories/#thm
 * feroxbuster can do wildcard auto-filtering.
 * gobuster only returns on 200,204,301,302,307,403 by default.
 
-update at Aug 2022.
+###### update at Aug 2022.
 * feroxbuster for content or direcory finding https://epi052.github.io/feroxbuster-docs/docs/examples/core-features/
 * ffuf for vhost or subdoamin looking, or general fuzzing
 * gobuster for verbose fuzz bad requests or bad response
 e.g
-```
+```bash
 gobuster fuzz -u http://ip:portFUZZ -w /usr/swagger.txt -t 50 -v > go2.txt
 cat go2.txt | grep --invert-match "Lenght=XX"
 ```
 
-update at Jan 2023.
+##### update at Jan 2023.
 * fuff stay for vhost or subdoamin
 * wfuzz do the general fuzzing
+
+### Holy war on Scanning tools
+* Nmap not suitable for the full scan especially for CTF, HTB or THM. Run others to find opening ports first
+* Rustscan is fast but sometimes missing ports. https://github.com/RustScan/RustScan/issues/494
+* Use masscan as a backup runner.
+i.e.
+```bash
+masscan -p1-65535,U:1-65535 $IP --rate=2000 -e tun0
+```
 
 ### Tools
 * HackTools https://addons.mozilla.org/en-US/firefox/addon/hacktools/
