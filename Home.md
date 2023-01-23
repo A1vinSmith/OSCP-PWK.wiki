@@ -17,18 +17,20 @@ https://shishirsubedi.com.np/categories/#thm
 ### Holy war on Fuzzing tools
 * feroxbuster can do wildcard auto-filtering.
 * gobuster only returns on 200,204,301,302,307,403 by default.
-* Sometimes ffuf is better. 
-* In summarize, need to use them all.
 
 update at Aug 2022.
-* feroxbuster for content or dir finding https://epi052.github.io/feroxbuster-docs/docs/examples/core-features/
-* ffuf for vhost or subdoamin looking and general fuzzing
-* gobuster for verbose fuzz bad requests.
+* feroxbuster for content or direcory finding https://epi052.github.io/feroxbuster-docs/docs/examples/core-features/
+* ffuf for vhost or subdoamin looking, or general fuzzing
+* gobuster for verbose fuzz bad requests or bad response
 e.g
 ```
 gobuster fuzz -u http://ip:portFUZZ -w /usr/swagger.txt -t 50 -v > go2.txt
 cat go2.txt | grep --invert-match "Lenght=XX"
 ```
+
+update at Jan 2023.
+* fuff stay for vhost or subdoamin
+* wfuzz do the general fuzzing
 
 ### Tools
 * HackTools https://addons.mozilla.org/en-US/firefox/addon/hacktools/
