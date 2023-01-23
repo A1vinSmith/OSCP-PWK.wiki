@@ -32,6 +32,8 @@ cat go2.txt | grep --invert-match "Lenght=XX"
 * fuff stay for vhost or subdoamin
 * wfuzz do the general fuzzing
 
+More on that: https://github.com/A1vinSmith/OSCP-PWK/wiki/Web-Enumeration
+
 ### Holy war on Scanning tools
 * Nmap not suitable for the full scan especially for CTF, HTB or THM. Run others to find opening ports first
 * Rustscan is fast but sometimes missing ports. https://github.com/RustScan/RustScan/issues/494
