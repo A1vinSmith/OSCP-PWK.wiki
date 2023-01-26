@@ -1,4 +1,5 @@
 # Check `curl`, `python`, `ssh`, `netcat` for linux
+* https://github.com/A1vinSmith/OSCP-PWK/wiki/Netcat
 ### If nothing there
 https://unix.stackexchange.com/questions/83926/how-to-download-a-file-using-just-bash-and-nothing-else-no-curl-wget-perl-et
 
