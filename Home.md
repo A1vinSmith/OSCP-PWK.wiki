@@ -16,16 +16,22 @@ https://shishirsubedi.com.np/categories/#thm
 
 ### Holy war on Fuzzing tools
 * feroxbuster can do wildcard auto-filtering.
-* gobuster only returns on 200,204,301,302,307,403 by default.
+* gobuster only returns on 200,204,301,302,307,403 by default. But extension added by default.
 
 ###### update at Aug 2022.
-* feroxbuster for content or direcory finding https://epi052.github.io/feroxbuster-docs/docs/examples/core-features/
-* ffuf for vhost or subdoamin looking, or general fuzzing
-* gobuster for verbose fuzz bad requests or bad response
+* feroxbuster for content or directory finding https://epi052.github.io/feroxbuster-docs/docs/examples/core-features/
+* ffuf for vhost or subdomain looking, or general fuzzing
+```bash
+ffuf -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-20000.txt -u http://$IP -H 'Host: FUZZ.schooled.htb' -fs 20750
+```
+
+* gobuster for verbose fuzz bad requests or bad response. Or use proxy.
 e.g
 ```bash
 gobuster fuzz -u http://ip:portFUZZ -w /usr/swagger.txt -t 50 -v > go2.txt
 cat go2.txt | grep --invert-match "Lenght=XX"
+
+gobuster dir -u http://127.0.0.1/app --proxy 'http://lance.friedman:pass@10.129.225.107:3128' -w /usr/share/wordlists/dirb/common.txt -x py
 ```
 
 ##### update at Jan 2023.
