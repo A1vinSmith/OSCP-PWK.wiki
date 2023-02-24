@@ -1,5 +1,7 @@
-### First stage `;-- -`
-https://www.youtube.com/watch?v=YHHWvXBfwQ8
+### First stage 
+* `;-- -`
+* always check for SQLi with both `'` and `"`
+* https://www.youtube.com/watch?v=YHHWvXBfwQ8
 
 ### Cheat-sheet and Payload
 1. https://github.com/danielmiessler/SecLists/blob/master/Fuzzing/SQLi/Generic-SQLi.txt
