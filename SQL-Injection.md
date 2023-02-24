@@ -2,9 +2,10 @@
 * `;-- -`
 * always check for SQLi with both `'` and `"`
 * https://www.youtube.com/watch?v=YHHWvXBfwQ8
+* Portswigger's Cheatsheet is good. But lack of sqlite
 
 ### Cheat-sheet and Payload
-1. https://github.com/danielmiessler/SecLists/blob/master/Fuzzing/SQLi/Generic-SQLi.txt
+1. https://portswigger.net/web-security/sql-injection/cheat-sheet
 2. https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection 
 3. https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/
 4. https://github.com/payloadbox/sql-injection-payload-list
