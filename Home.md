@@ -31,8 +31,6 @@ cat go2.txt | grep --invert-match "Lenght=XX"
 gobuster dir -u http://127.0.0.1/app --proxy 'http://lance.friedman:pass@10.129.225.107:3128' -w /usr/share/wordlists/dirb/common.txt -x py
 ```
 
-##### update at Jan 2023.
-* fuff stay for vhost or subdoamin
 * wfuzz do the general fuzzing
 
 More on that: https://github.com/A1vinSmith/OSCP-PWK/wiki/Web-Enumeration
