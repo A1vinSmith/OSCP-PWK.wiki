@@ -15,8 +15,9 @@ https://0xdf.gitlab.io/
 https://shishirsubedi.com.np/categories/#thm
 
 ### Holy war on Fuzzing tools
-* feroxbuster can do wildcard auto-filtering.
-* gobuster only returns on 200,204,301,302,307,403 by default.
+* feroxbuster can do wildcard auto-filtering. `User-Agent: feroxbuster/<version>`
+* gobuster only returns on 200,204,301,302,307,403 by default. `User-Agent: gobuster/<version>`. I didn't make proxychain work for it. Used `https_proxy=localhost:8080` instead.
+* dirb used `User-Agent: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)` by default.
 
 ###### update at Aug 2022.
 * feroxbuster for content or directory finding https://epi052.github.io/feroxbuster-docs/docs/examples/core-features/
