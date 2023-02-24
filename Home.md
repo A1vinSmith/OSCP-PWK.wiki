@@ -8,9 +8,6 @@
 * https://highon.coffee/blog/reverse-shell-cheat-sheet/
 * https://www.revshells.com/
 
-### HTB writeups
-https://0xdf.gitlab.io/
-
 ### THM writeups
 https://shishirsubedi.com.np/categories/#thm
 
