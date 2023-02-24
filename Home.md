@@ -32,6 +32,7 @@ gobuster dir -u http://127.0.0.1/app --proxy 'http://lance.friedman:pass@10.129.
 ```
 
 * wfuzz do the general fuzzing
+https://github.com/A1vinSmith/OSCP-PWK/wiki/FUZZ
 
 More on that: https://github.com/A1vinSmith/OSCP-PWK/wiki/Web-Enumeration
 
