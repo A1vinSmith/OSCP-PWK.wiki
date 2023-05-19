@@ -5,6 +5,20 @@ https://tryhackme.com/room/linuxprivesc
 
 https://tryhackme.com/room/linuxprivescarena
 
+# Start with better shell
+```bash
+script /dev/null -c bash
+
+^Z
+
+stty raw -echo; fg
+nc -lnvp 443
+            reset
+reset: unknown terminal type unknown
+Terminal type? screen
+www-data@victim:~/dirs$ 
+```
+
 # History
 checking users, architecture and services.
 ```
