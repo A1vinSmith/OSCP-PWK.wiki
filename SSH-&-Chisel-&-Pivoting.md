@@ -101,9 +101,15 @@ This is going to open an ssh session from TARGET to our local Kali (or whatever 
 -Dynamic (-D)
 Dynamic takes an unused port and forwards it on an application level thru TARGET's ssh server. This mean's instead of grabbing or sending a server, we're basically turning TARGET into a network interface for US.
 ```
-$ ssh -f -N -D 9999 user@192.168.1.2
+$ ssh -f -N -D local_port user@192.168.1.2
 ```
-This will create a socks proxy on 127.0.0.1:9999, forward it to TARGET's ssh server, and out the other side. Giving us access to any additional resources and subnets that TARGET has access to. Now we can forward any program through the socks proxy with proxychains just like we're on the local network.
+This will create a socks proxy on 127.0.0.1:local_port , forward it to TARGET's ssh server, and out the other side. Giving us access to any additional resources and subnets that TARGET has access to. Now we can forward any program through the socks proxy with proxychains just like we're on the local network.
+
+```conf
+# Change to 1085 for THM Capstone
+# socks4 	127.0.0.1 1085
+socks5 	127.0.0.1 1085
+```
 
 -Proxychains(-ng)
 https://github.com/rofl0r/proxychains-ng.git
