@@ -8,6 +8,9 @@ wfuzz -c -z range,1-65535 http://10.129.1.117:60000/url.php?path=http://localhos
 --hc/hl/hw/hh N[,N]+      : Hide responses with the specified code/lines/words/chars (Use BBB for taking values from baseline)
 
 wfuzz -c -z range,1-65535 --hl 2 http://10.129.1.117:60000/url.php?path=http://localhost:FUZZ
+
+# Fuzz host headers
+wfuzz -c -w /usr/share/seclists/Miscellaneous/web/http-request-headers/http-request-headers-fields-large.txt -u http://$IP/admin.php -H "FUZZ: Control_internal_IP" --hh 89chars
 ```
 
 ##### Samples POST
