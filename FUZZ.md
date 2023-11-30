@@ -12,7 +12,7 @@ wfuzz -c -z range,1-65535 --hl 2 http://10.129.1.117:60000/url.php?path=http://l
 # Fuzz host headers
 wfuzz -c -w /usr/share/seclists/Miscellaneous/web/http-request-headers/http-request-headers-fields-large.txt -u http://$IP/admin.php -H "FUZZ: Control_internal_IP" --hh 89chars
 
-# Fuzz Paramaters
+# Fuzz Parameters
 ```
 
 ##### Samples POST
@@ -22,6 +22,7 @@ wfuzz -c -z file,names.txt --hh 7074 -d "username=FUZZ&password=whatev" http://1
 ```
 
 ### ffuf
+##### Fuzz Parameters
 
 ### Bash
 ##### Slower way Curl
