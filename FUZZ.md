@@ -1,3 +1,5 @@
+Check Web Enumeration page for directory bruteforce
+
 ### wfuzz
 ##### Display payload
 `wfuzz -z help`
