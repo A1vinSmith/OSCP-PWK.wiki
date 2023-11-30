@@ -15,6 +15,8 @@ wfuzz -c -z range,1-65535 --hl 2 http://10.129.1.117:60000/url.php?path=http://l
 wfuzz -c -w /usr/share/seclists/Miscellaneous/web/http-request-headers/http-request-headers-fields-large.txt -u http://$IP/admin.php -H "FUZZ: Control_internal_IP" --hh 89chars
 
 # Fuzz Parameters
+
+
 ```
 
 ##### Samples POST
@@ -25,7 +27,9 @@ wfuzz -c -z file,names.txt --hh 7074 -d "username=FUZZ&password=whatev" http://1
 
 ### ffuf
 ##### Fuzz Parameters
-
+```bash
+ffuf -w /usr/share/seclists/Discovery/Web-Content/api/objects.txt -u 'https://streamio.htb/admin/?FUZZ=' -b PHPSESSID=5b81mitco4j6hgiljr9euhqj1c -fs 1678
+```
 ### Bash
 ##### Slower way Curl
 ```
