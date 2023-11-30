@@ -14,9 +14,12 @@ wfuzz -c -z range,1-65535 --hl 2 http://10.129.1.117:60000/url.php?path=http://l
 # Fuzz host headers
 wfuzz -c -w /usr/share/seclists/Miscellaneous/web/http-request-headers/http-request-headers-fields-large.txt -u http://$IP/admin.php -H "FUZZ: Control_internal_IP" --hh 89chars
 
-# Fuzz Parameters
+# Fuzz parameters
+### Fuzzing Custom headers
+wfuzz -u 'https://streamio.htb/admin/?FUZZ=' -w /usr/share/seclists/Discovery/Web-Content/api/objects.txt -H "Cookie: PHPSESSID=5b81mitco4j6hgiljr9euhqj1c" --hh 1678
 
-
+### Fuzzing Cookies
+wfuzz -u 'https://streamio.htb/admin/?FUZZ=' -w /usr/share/seclists/Discovery/Web-Content/api/objects.txt -b "PHPSESSID=5b81mitco4j6hgiljr9euhqj1c" --hh 1678
 ```
 
 ##### Samples POST
