@@ -37,7 +37,7 @@
 ### Sqlmap DO NOT USE IN OSCP EXAM
 https://gist.github.com/A1vinSmith/2305fb2ad94541eac8f2bff43752ac78
 
-### MSSQL Write file & command injection that payloadallthething missed
+### MSSQL Write file & command injection that missed from above
 ```sql
 1';CREATE TABLE sqlmapoutput(id INT PRIMARY KEY IDENTITY, data NVARCHAR(4000))--
 
