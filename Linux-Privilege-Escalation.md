@@ -83,7 +83,7 @@ grep 'marcus' /etc -R 2>/dev/null
 ### Groups
 1. `groups`
 2. `find / -group staff 2>/dev/null`
-3. `pspy`
+3. `pspy` 
 
 Debian: https://wiki.debian.org/SystemGroups
 
@@ -176,7 +176,7 @@ gdbus call --system --dest com.ubuntu.USBCreator --object-path /com/ubuntu/USBCr
 # Tools with the log
 * `./linpeas.sh | tee linlog.txt` 
 * `sed -n -e 1,500p winpeas_fast`       -> Read result separately to fit the terminal
-* [pspy](https://github.com/DominicBreuker/pspy) Always try to login via ssh again after setup
+* [pspy](https://github.com/DominicBreuker/pspy) Always try to login via ssh again after setup since it may trigger some treats. Also be patient on it
 * `ps -ef | grep root`
 * If Python2 exist https://github.com/sleventyeleven/linuxprivchecker
 
