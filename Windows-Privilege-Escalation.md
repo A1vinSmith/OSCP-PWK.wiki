@@ -8,6 +8,14 @@
 
 responder when you can trigger/poison a service that let other users take action on that. e.g. SMB attack
 
+# Find creds or scripts
+```cmd
+C:\Users>dir /S /B *.ps1
+
+The /S switch lists files recursively (including subdirectories).
+The /B switch displays only the file names without additional information.
+```
+
 # Scheduled Tasks
 * https://steflan-security.com/windows-privilege-escalation-scheduled-tasks/
 ### By pass restricted set of privileges
