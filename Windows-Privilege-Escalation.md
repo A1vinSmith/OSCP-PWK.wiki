@@ -6,14 +6,16 @@
 
 `tasklist /svc`
 
-responder when you can trigger/poison a service that let other users take action on that. e.g. SMB attack
+responder when you can trigger/poison a service that lets other users take action on that. e.g. SMB attack
 
 # Find creds or scripts
 ```cmd
 C:\Users>dir /S /B *.ps1
 
-The /S switch lists files recursively (including subdirectories).
+The /S switch lists files recursively (including sub-directories).
 The /B switch displays only the file names without additional information.
+
+Get-ChildItem -Recurse -Filter nc.exe
 ```
 
 # Scheduled Tasks
