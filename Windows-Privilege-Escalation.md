@@ -18,6 +18,9 @@ The /B switch displays only the file names without additional information.
 Get-ChildItem -Recurse -Filter nc.exe
 ```
 
+# Constrained Language mode
+* https://notes.qazeer.io/windows/bypass_ps_constrainedlanguagemode
+
 # Scheduled Tasks
 * https://steflan-security.com/windows-privilege-escalation-scheduled-tasks/
 ### By pass restricted set of privileges
