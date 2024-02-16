@@ -2,10 +2,12 @@
 `exploit -j` or `ctrl+Z`
 
 ### List sessions
-`sessions`
+`sessions -l`
 
 ### Privilege Escalation
 `search suggester`
 
-### Watch this if decided to use it in OSCP
+### Watch this if decide to use it in OSCP
 https://youtu.be/e9lVyFH7-4o
+
+* https://www.hackingarticles.in/metasploit-for-pentester-mimikatz/
