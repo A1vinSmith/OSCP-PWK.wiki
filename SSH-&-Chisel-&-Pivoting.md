@@ -11,6 +11,7 @@ scp file <remote_username>@<IPorHost>:<PathToFile>   <LocalFileLocation>
 ```
 
 ### Generate SSH shell and use port forward
+* https://0xdf.gitlab.io/2020/06/23/htb-popcorn.html#priv-www-data--root
 ```
 # In victim
 ssh-keygen -t rsa
