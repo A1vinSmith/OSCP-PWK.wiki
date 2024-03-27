@@ -26,6 +26,9 @@ Get-ChildItem -Recurse -Filter nc.exe
 ### By pass restricted set of privileges
 * https://github.com/A1vinSmith/FullPowers
 
+# Fodhelper
+* PEN-300 Advanced Antivirus Evasion
+
 # Privilege Escalation Abusing Tokens that HTB Academy missed 
 ### SeBackupPrivilege
 * https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation/privilege-escalation-abusing-tokens#sebackupprivilege-3.1.4
