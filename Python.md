@@ -13,6 +13,8 @@ https://github.com/A1vinSmith/arbitrary-python
 ### Python3
 `python3 -m http.server` The default port is 8000
 
+if not working `script /dev/null -c bash`
+
 # Get a stable shell
 1. Another netcat listener for the below
 ```
