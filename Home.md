@@ -37,8 +37,10 @@ https://github.com/A1vinSmith/OSCP-PWK/wiki/FUZZ
 More on that: https://github.com/A1vinSmith/OSCP-PWK/wiki/Web-Enumeration
 
 ###### update at Sep 2024
-ffuf `-request            File containing the raw http request`
-ffuf `-u http://x.htb/upload-cover -X POST -request request.txt -w ports.txt`
+```bash
+ffuf -request            File containing the raw http request
+ffuf -u http://x.htb/upload-cover -X POST -request request.txt -w ports.txt
+```
 
 Due to the slow performance of Burp Suite's Intruder tool for fuzzing, a faster alternative `ffuf`. To set up the scan, save the raw request to a file named request.txt and created another file called ports.txt...
 
