@@ -76,9 +76,10 @@ getcap -r / 2>/dev/null
 ls -al /usr/bin/ | grep -i suid-binary
 man capabilities
 ```
-or specific a user
+or specific a text 
 ```
 grep 'marcus' /etc -R 2>/dev/null
+grep --text "flag{" / -R 2>/dev/null
 ```
 ### Groups
 1. `groups`
